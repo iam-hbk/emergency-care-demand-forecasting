@@ -1,4 +1,5 @@
 """From the raw portal files to every table in results/."""
+import hashlib
 import json
 import platform
 import subprocess
@@ -30,6 +31,12 @@ def git_commit() -> str | None:
         return out + ("-dirty" if dirty else "")
     except (OSError, subprocess.CalledProcessError):
         return None
+
+
+def code_digest() -> str:
+    """Hash of the package source and config, comparable across clones and the public mirror."""
+    files = sorted((ROOT / "src").rglob("*.py")) + [ROOT / "config.toml"]
+    return hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()
 
 
 def quick_settings(cfg: dict) -> dict:
@@ -105,7 +112,7 @@ def run(cfg: dict, out: Path) -> None:
     pd.concat(tables["coefficients"]).to_csv(out / "linear_coefficients.csv", index=False)
 
     record.update({"config": cfg, "started": started.isoformat(timespec="seconds"), "runtime_minutes": round((time.time() - t0) / 60, 1),
-                   "git_commit": git_commit(), "python": platform.python_version(), "platform": platform.platform(),
+                   "git_commit": git_commit(), "code_sha256": code_digest(), "python": platform.python_version(), "platform": platform.platform(),
                    "packages": {p: version(p) for p in PACKAGES}, "data_sha256": checksums, "data_portal": data.dataset_info(raw)})
     (out / "run.json").write_text(json.dumps(record, indent=2, ensure_ascii=False, default=str))
     print(f"done in {record['runtime_minutes']} minutes", flush=True)
