@@ -51,6 +51,7 @@ def quick_settings(cfg: dict) -> dict:
 
 def run(cfg: dict, out: Path) -> None:
     started, t0 = datetime.now(timezone.utc), time.time()
+    code = {"git_commit": git_commit(), "code_sha256": code_digest()}
     out.mkdir(parents=True, exist_ok=True)
     raw = ROOT / cfg["data"]["raw_dir"]
     checksums = data.verify(raw)
@@ -112,7 +113,7 @@ def run(cfg: dict, out: Path) -> None:
     pd.concat(tables["coefficients"]).to_csv(out / "linear_coefficients.csv", index=False)
 
     record.update({"config": cfg, "started": started.isoformat(timespec="seconds"), "runtime_minutes": round((time.time() - t0) / 60, 1),
-                   "git_commit": git_commit(), "code_sha256": code_digest(), "python": platform.python_version(), "platform": platform.platform(),
+                   **code, "python": platform.python_version(), "platform": platform.platform(),
                    "packages": {p: version(p) for p in PACKAGES}, "data_sha256": checksums, "data_portal": data.dataset_info(raw)})
     (out / "run.json").write_text(json.dumps(record, indent=2, ensure_ascii=False, default=str))
     print(f"done in {record['runtime_minutes']} minutes", flush=True)
