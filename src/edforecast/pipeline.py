@@ -1,0 +1,111 @@
+"""From the raw portal files to every table in results/."""
+import json
+import platform
+import subprocess
+import time
+from datetime import datetime, timezone
+from importlib.metadata import version
+from pathlib import Path
+
+import pandas as pd
+from joblib import Parallel, delayed
+
+from . import data, features as F
+from .evaluate import BASELINES, Design, block_bootstrap, forecast_month, methods, score, seasonal_naive_scale
+from .models import TUNED
+from .tune import tune
+
+ROOT = Path(__file__).resolve().parents[2]
+PACKAGES = ["numpy", "pandas", "scikit-learn", "torch", "optuna", "shap", "matplotlib"]
+
+
+def month_starts(year: int, count: int = 12) -> list[pd.Timestamp]:
+    return [pd.Timestamp(year=year, month=m, day=1) for m in range(1, count + 1)]
+
+
+def git_commit() -> str | None:
+    try:
+        out = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", "src", "config.toml"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        return out + ("-dirty" if dirty else "")
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
+def quick_settings(cfg: dict) -> dict:
+    """A few minutes end to end: checks the code paths, not the results."""
+    cfg = json.loads(json.dumps(cfg))
+    cfg["tuning"] = {"trials": 2, "trials_slow": 2}
+    cfg["lstm"]["seeds"] = 1
+    cfg["bootstrap"]["reps"] = 50
+    cfg["quick_months"] = 2
+    return cfg
+
+
+def run(cfg: dict, out: Path) -> None:
+    started, t0 = datetime.now(timezone.utc), time.time()
+    out.mkdir(parents=True, exist_ok=True)
+    raw = ROOT / cfg["data"]["raw_dir"]
+    checksums = data.verify(raw)
+    panel = data.build_panel(raw, ROOT / cfg["data"]["crosswalk"], cfg["data"]["last_month"], cfg["data"]["min_months_2013_2023"])
+    panel.to_csv(out / "panel.csv", index=False)
+    hospitals = pd.read_csv(ROOT / cfg["data"]["crosswalk"]).merge(data.continuity(panel), on="hospital")
+    hospitals.to_csv(out / "hospitals.csv", index=False)
+    print(f"panel: {panel.hospital.nunique()} hospitals, {len(panel)} hospital-months", flush=True)
+
+    design_cfg, f_cfg = cfg["design"], cfg["features"]
+    d = F.add_features(panel, design_cfg["targets"], f_cfg["target_lags"], f_cfg["indicators"], cfg["lstm"]["window"])
+    n_months = cfg.get("quick_months", 12)
+    dev_months = month_starts(design_cfg["development_year"], n_months)
+    eval_months = [m for y in design_cfg["evaluation_years"] for m in month_starts(y, n_months)]
+    trials = {f: cfg["tuning"]["trials_slow"] if f in ("Random forest", "LSTM") else cfg["tuning"]["trials"] for f in TUNED}
+    workers = cfg["run"]["workers"]
+
+    record = {"targets": {}}
+    tables = {k: [] for k in ("scorecard", "intervals", "per_hospital", "ablation", "trials", "shap", "importance", "coefficients")}
+    for target in design_cfg["targets"]:
+        indicators, missing = F.usable_indicators(d, target, f_cfg["indicators"], design_cfg["development_year"], f_cfg["max_missing_share"])
+        design = Design(target, f_cfg["target_lags"], indicators, cfg["lstm"]["window"], cfg["seed"], cfg["lstm"]["seeds"], design_cfg["local_min_months"])
+        print(f"{target}: tuning on {design_cfg['development_year']}", flush=True)
+        chosen, trial_log = tune(d, design, dev_months, trials, workers)
+        tables["trials"].append(trial_log)
+
+        print(f"{target}: forecasting {len(eval_months)} months", flush=True)
+        main, ablation = methods(indicators)
+        parts = Parallel(n_jobs=workers)(delayed(forecast_month)(d, m, design, chosen, main, ablation) for m in eval_months)
+        P = pd.concat([p["predictions"] for p in parts], ignore_index=True)
+        P.to_csv(out / f"forecasts_{target}.csv", index=False)
+        for key in ("shap", "importance", "coefficients"):
+            tables[key].append(pd.concat([p[key] for p in parts], ignore_index=True).assign(target=target))
+
+        scale = seasonal_naive_scale(panel, target, tuple(design_cfg["mase_scale_months"]))
+        names = BASELINES + [m.name for m in main]
+        lstm_runs = [c for c in P.columns if c.startswith("LSTM, seed")]
+        for period, rows in [("2023-2025", P)] + [(str(y), P[P.month.dt.year == y]) for y in design_cfg["evaluation_years"]]:
+            for m in names + lstm_runs:
+                tables["scorecard"].append({"target": target, "years": period, "method": m, **score(rows, m, scale)})
+            for m in [a.name for a in ablation]:
+                tables["ablation"].append({"target": target, "years": period, "method": m, **score(rows, m, scale)})
+        ci = block_bootstrap(P, names, cfg["bootstrap"]["reps"], cfg["bootstrap"]["block_months"], cfg["seed"]).assign(target=target, years="2023-2025")
+        tables["intervals"].append(ci)
+        for (hospital, m), rows in P.melt(id_vars=["hospital", "month", "actual"], value_vars=names, var_name="method").groupby(["hospital", "method"]):
+            e = rows.value - rows.actual
+            tables["per_hospital"].append({"target": target, "hospital": hospital, "method": m, "MAE": e.abs().mean(), "WAPE": 100 * e.abs().sum() / rows.actual.sum(), "median_actual": rows.actual.median()})
+        record["targets"][target] = {"indicators": indicators, "indicator_missing_share": missing, "chosen": chosen,
+                                     "training_rows_first_month": int(len(d[d.month < eval_months[0]].dropna(subset=design.required()))),
+                                     "forecasts": int(len(P))}
+
+    scorecard = pd.DataFrame(tables["scorecard"]).merge(pd.concat(tables["intervals"]), on=["target", "years", "method"], how="left")
+    scorecard.to_csv(out / "scorecard.csv", index=False)
+    pd.DataFrame(tables["ablation"]).to_csv(out / "ablation.csv", index=False)
+    pd.DataFrame(tables["per_hospital"]).to_csv(out / "per_hospital.csv", index=False)
+    pd.concat(tables["trials"]).to_csv(out / "tuning_trials.csv", index=False)
+    pd.concat(tables["shap"]).to_csv(out / "shap_values.csv", index=False)
+    pd.concat(tables["importance"]).to_csv(out / "permutation_importance.csv", index=False)
+    pd.concat(tables["coefficients"]).to_csv(out / "linear_coefficients.csv", index=False)
+
+    record.update({"config": cfg, "started": started.isoformat(timespec="seconds"), "runtime_minutes": round((time.time() - t0) / 60, 1),
+                   "git_commit": git_commit(), "python": platform.python_version(), "platform": platform.platform(),
+                   "packages": {p: version(p) for p in PACKAGES}, "data_sha256": checksums, "data_portal": data.dataset_info(raw)})
+    (out / "run.json").write_text(json.dumps(record, indent=2, ensure_ascii=False, default=str))
+    print(f"done in {record['runtime_minutes']} minutes", flush=True)

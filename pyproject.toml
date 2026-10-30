@@ -1,0 +1,35 @@
+[project]
+name = "edforecast"
+version = "1.0.0"
+description = "Reproducible and explainable one-month-ahead forecasts of hospital emergency care demand from routine open data"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "optuna>=5.0.0",
+    "pandas>=3.1.0",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "shap>=0.54.1",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+edforecast = "edforecast.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.8,<0.9"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "nbconvert>=7.17.2",
+    "pytest>=9.2.0",
+]

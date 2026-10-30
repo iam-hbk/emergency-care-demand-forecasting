@@ -1,0 +1,41 @@
+# Every setting the results depend on. results/run.json records a copy with each run.
+
+seed = 220080995
+
+[data]
+raw_dir = "data/raw"
+crosswalk = "data/crosswalk.csv"
+last_month = "2025-12"
+# A hospital is kept if it reports total attendances from January 2013
+# in at least this many of the 132 months up to December 2023.
+min_months_2013_2023 = 130
+
+[design]
+targets = ["emergency_cases", "all_attendances"]
+development_year = 2022
+evaluation_years = [2023, 2024, 2025]
+# MASE scale: each hospital's seasonal naive error over these months (before evaluation)
+mase_scale_months = ["2014-01", "2022-12"]
+# Local (one hospital at a time) models need this much history
+local_min_months = 24
+
+[features]
+target_lags = [1, 2, 3, 12]
+indicators = ["patient_days", "consultations", "discharges", "beds", "occupancy"]
+# Fixed before modelling: drop an indicator if it is missing in more than this share of usable rows
+max_missing_share = 0.05
+
+[tuning]
+trials = 40
+trials_slow = 20   # random forest and LSTM
+
+[lstm]
+window = 12
+seeds = 5
+
+[bootstrap]
+reps = 1000
+block_months = 3
+
+[run]
+workers = 6
