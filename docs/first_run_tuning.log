@@ -1,0 +1,14 @@
+# Tuning log of the first full run, 30 October 2026 (stopped before the end; superseded)
+# Several chosen values sat on the edge of their ranges, so the ranges in models.suggest were widened.
+emergency_cases: tuning on 2022
+  emergency_cases Ridge regression: MAE 485.8 with {'alpha': 992.9777841635808}
+  emergency_cases Poisson GLM: MAE 528.0 with {'alpha': 0.9929777841635812}
+  emergency_cases Random forest: MAE 483.3 with {'max_depth': 3, 'min_samples_leaf': 28, 'max_features': 0.39648220166343495}
+  emergency_cases Gradient boosting: MAE 486.4 with {'learning_rate': 0.01763964821881711, 'max_iter': 140, 'max_depth': 2, 'min_samples_leaf': 92, 'l2_regularization': 0.00041362157061313734}
+  emergency_cases LSTM: MAE 476.6 with {'hidden': 8, 'epochs': 303, 'lr': 0.023954312758325953, 'weight_decay': 6.015704992037929e-06}
+all_attendances: tuning on 2022
+  all_attendances Ridge regression: MAE 1105.4 with {'alpha': 992.9777841635808}
+  all_attendances Poisson GLM: MAE 1317.4 with {'alpha': 0.9929777841635812}
+  all_attendances Random forest: MAE 1170.3 with {'max_depth': 3, 'min_samples_leaf': 20, 'max_features': 0.4873492724872839}
+  all_attendances Gradient boosting: MAE 1075.5 with {'learning_rate': 0.07153790031590745, 'max_iter': 225, 'max_depth': 5, 'min_samples_leaf': 54, 'l2_regularization': 0.0010255170881458043}
+  all_attendances LSTM: MAE 1158.2 with {'hidden': 11, 'epochs': 238, 'lr': 0.015149729670542083, 'weight_decay': 7.604403914889245e-06}

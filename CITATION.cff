@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Forecasting emergency care demand from routine hospital data: a reproducible and explainable pipeline"
+authors:
+  - family-names: Kaumbu
+    given-names: Penekitete Heritier
+    affiliation: "Centre for Applied Data Science, University of Johannesburg"
+version: 1.0.0
+date-released: 2026-10-30
+license: MIT
+repository-code: "https://github.com/iam-hbk/emergency-care-demand-forecasting"
+keywords:
+  - emergency department
+  - demand forecasting
+  - reproducibility
+  - explainable AI
+  - SHAP

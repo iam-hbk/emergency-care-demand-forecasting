@@ -16,23 +16,27 @@ TREES = ["Random forest", "Gradient boosting"]
 
 
 def suggest(family: str, trial) -> dict:
-    """Optuna search space for each family. Ranges follow the defaults and common practice for tabular data of this size."""
+    """Optuna search space for each family.
+
+    The first full run (30 October 2026) chose values on the edge of the ridge, Poisson
+    and tree-depth ranges, so those ranges were widened. Only the 2022 tuning log was used.
+    """
     if family == "Ridge regression":
-        return {"alpha": trial.suggest_float("alpha", 1e-3, 1e3, log=True)}
+        return {"alpha": trial.suggest_float("alpha", 1e-3, 1e5, log=True)}
     if family == "Poisson GLM":
-        return {"alpha": trial.suggest_float("alpha", 1e-6, 1.0, log=True)}
+        return {"alpha": trial.suggest_float("alpha", 1e-6, 100.0, log=True)}
     if family == "Random forest":
-        return {"max_depth": trial.suggest_int("max_depth", 3, 14),
-                "min_samples_leaf": trial.suggest_int("min_samples_leaf", 1, 40),
+        return {"max_depth": trial.suggest_int("max_depth", 1, 14),
+                "min_samples_leaf": trial.suggest_int("min_samples_leaf", 1, 100),
                 "max_features": trial.suggest_float("max_features", 0.3, 1.0)}
     if family == "Gradient boosting":
         return {"learning_rate": trial.suggest_float("learning_rate", 0.01, 0.3, log=True),
                 "max_iter": trial.suggest_int("max_iter", 50, 600),
-                "max_depth": trial.suggest_int("max_depth", 2, 8),
-                "min_samples_leaf": trial.suggest_int("min_samples_leaf", 5, 100),
+                "max_depth": trial.suggest_int("max_depth", 1, 8),
+                "min_samples_leaf": trial.suggest_int("min_samples_leaf", 5, 400),
                 "l2_regularization": trial.suggest_float("l2_regularization", 1e-4, 10.0, log=True)}
     if family == "LSTM":
-        return {"hidden": trial.suggest_int("hidden", 8, 64, log=True),
+        return {"hidden": trial.suggest_int("hidden", 4, 64, log=True),
                 "epochs": trial.suggest_int("epochs", 50, 400),
                 "lr": trial.suggest_float("lr", 1e-3, 3e-2, log=True),
                 "weight_decay": trial.suggest_float("weight_decay", 1e-6, 1e-2, log=True)}
