@@ -1,0 +1,36 @@
+hospital,name_from_2024,matched_by,mean_2023,mean_2024,ratio
+"Centro Hospitalar Barreiro/Montijo, EPE","Unidade Local de Saúde do Arco Ribeirinho, EPE",merger (checked by hand),13074.917,12024.833,0.92
+"Centro Hospitalar Entre Douro e Vouga, EPE","Unidade Local de Saúde de Entre Douro e Vouga, EPE","same name, new prefix",19018.583,16358.083,0.86
+"Centro Hospitalar Médio Tejo, EPE","Unidade Local de Saúde do Médio Tejo, EPE","same name, new prefix",12863.167,12827.583,0.997
+"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE","Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE","same name, new prefix",6021.833,5645.5,0.938
+"Centro Hospitalar Tondela-Viseu, EPE","Unidade Local de Saúde de Dão-Lafões, EPE",merger (checked by hand),13718.583,13426.833,0.979
+"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE","Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE","same name, new prefix",15990.333,19369.333,1.211
+"Centro Hospitalar Tâmega e Sousa, EPE","Unidade Local de Saúde do Tâmega e Sousa, EPE","same name, new prefix",16781.667,17726.25,1.056
+"Centro Hospitalar Universitário Cova da Beira, EPE","Unidade Local de Saúde da Cova da Beira, EPE","same name, new prefix",5848.917,5938.75,1.015
+"Centro Hospitalar Universitário Lisboa Central, EPE","Unidade Local de Saúde de São José, EPE",merger (checked by hand),20676.583,20943.833,1.013
+"Centro Hospitalar Universitário de Lisboa Norte, EPE","Unidade Local de Saúde de Santa Maria, EPE",merger (checked by hand),16326.167,16344.083,1.001
+"Centro Hospitalar Universitário de São João, EPE","Unidade Local de Saúde de São João, EPE","same name, new prefix",22305.583,22132.583,0.992
+"Centro Hospitalar Universitário do Algarve,EPE","Unidade Local de Saúde do Algarve, EPE","same name, new prefix",31474.167,31729.917,1.008
+"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE","Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE","same name, new prefix",16387.25,15208.667,0.928
+"Centro Hospitalar de Leiria, EPE","Unidade Local de Saúde da Região de Leiria, EPE",merger (checked by hand),14631.0,12927.667,0.884
+"Centro Hospitalar de Lisboa Ocidental, EPE","Unidade Local de Saúde de Lisboa Ocidental, EPE","same name, new prefix",11590.333,11216.167,0.968
+"Centro Hospitalar de Setúbal, EPE","Unidade Local de Saúde da Arrábida, EPE",merger (checked by hand),9882.75,9661.417,0.978
+"Centro Hospitalar do Baixo Vouga, EPE","Unidade Local de Saúde da Região de Aveiro, EPE",merger (checked by hand),15061.583,14785.917,0.982
+"Centro Hospitalar do Médio Ave, EPE","Unidade Local de Saúde do Médio Ave, EPE","same name, new prefix",10619.75,10540.583,0.993
+"Centro Hospitalar do Oeste, EPE","Unidade Local de Saúde do Oeste, EPE","same name, new prefix",14134.167,14733.75,1.042
+"Centro Hospitalar e Universitário de Coimbra, EPE","Unidade Local de Saúde de Coimbra, EPE",merger (checked by hand),22630.0,24328.083,1.075
+"Hospital Distrital da Figueira da Foz, EPE","Unidade Local de Saúde do Baixo Mondego, EPE",merger (checked by hand),5998.167,5914.417,0.986
+"Hospital Distrital de Santarém, EPE","Unidade Local de Saúde da Lezíria, EPE",merger (checked by hand),10016.75,9521.917,0.951
+"Hospital Espírito Santo de Évora, EPE","Unidade Local de Saúde do Alentejo Central, EPE",merger (checked by hand),5665.25,5464.833,0.965
+"Hospital Garcia de Orta, EPE","Unidade Local de Saúde de Almada-Seixal, EPE",merger (checked by hand),12540.667,12022.083,0.959
+"Hospital Professor Doutor Fernando Fonseca, EPE","Unidade Local de Saúde de Amadora/Sintra, EPE",merger (checked by hand),20934.917,21089.583,1.007
+"Hospital Santa Maria Maior, EPE","Unidade Local de Saúde de Barcelos/Esposende, EPE",merger (checked by hand),5549.333,5481.833,0.988
+"Hospital de Cascais, PPP","Hospital de Cascais, PPP",same name,12711.75,13048.917,1.027
+"Unidade Local de Saúde da Guarda, EPE","Unidade Local de Saúde da Guarda, EPE",same name,8161.333,8537.0,1.046
+"Unidade Local de Saúde de Castelo Branco, EPE","Unidade Local de Saúde Castelo Branco, EPE","same name, new prefix",5800.583,6050.333,1.043
+"Unidade Local de Saúde de Matosinhos, EPE","Unidade Local de Saúde de Matosinhos, EPE",same name,7717.833,7625.25,0.988
+"Unidade Local de Saúde do Alto Minho, EPE","Unidade Local de Saúde do Alto Minho, EPE",same name,14255.583,14276.167,1.001
+"Unidade Local de Saúde do Baixo Alentejo, EPE","Unidade Local de Saúde do Baixo Alentejo, EPE",same name,9391.0,9740.417,1.037
+"Unidade Local de Saúde do Litoral Alentejano, EPE","Unidade Local de Saúde do Litoral Alentejano, EPE",same name,8090.667,8705.167,1.076
+"Unidade Local de Saúde do Nordeste, EPE","Unidade Local de Saúde do Nordeste, EPE",same name,8487.167,8864.083,1.044
+"Unidade Local de Saúde do Norte Alentejano, EPE","Unidade Local de Saúde do Alto Alentejo, EPE",merger (checked by hand),7463.167,7664.583,1.027

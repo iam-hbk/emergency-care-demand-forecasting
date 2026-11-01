@@ -14,7 +14,7 @@ cd emergency-care-demand-forecasting
 uv sync
 uv run edforecast verify     # the data files match their checksums
 uv run pytest                # 14 tests, about 20 seconds
-uv run edforecast run        # everything in results/, about 40 minutes on 6 cores
+uv run edforecast run        # everything in results/, about 50 minutes on 6 cores
 ```
 
 `uv run edforecast run --quick` goes through every step with two months per year and two tuning trials, in about 3 minutes. Use it to check a change before a full run. Its output goes to `results-quick/`, which git ignores.

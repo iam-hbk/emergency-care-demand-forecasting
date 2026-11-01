@@ -1,0 +1,205 @@
+{
+  "targets": {
+    "emergency_cases": {
+      "indicators": [
+        "patient_days",
+        "consultations",
+        "discharges",
+        "beds",
+        "occupancy"
+      ],
+      "indicator_missing_share": {
+        "patient_days": 0.004361370716510903,
+        "consultations": 0.0,
+        "discharges": 0.003115264797507788,
+        "beds": 0.003738317757009346,
+        "occupancy": 0.004984423676012461
+      },
+      "chosen": {
+        "Linear regression": {},
+        "Ridge regression": {
+          "alpha": 3086.8211168686225
+        },
+        "Poisson GLM": {
+          "alpha": 24.7730860096581
+        },
+        "Random forest": {
+          "max_depth": 1,
+          "min_samples_leaf": 90,
+          "max_features": 0.9134093016183442
+        },
+        "Gradient boosting": {
+          "learning_rate": 0.03238470483243157,
+          "max_iter": 486,
+          "max_depth": 8,
+          "min_samples_leaf": 44,
+          "l2_regularization": 0.241388402146106
+        },
+        "LSTM": {
+          "hidden": 11,
+          "epochs": 278,
+          "lr": 0.008627501155708475,
+          "weight_decay": 1.5077966177925297e-06
+        }
+      },
+      "training_rows_first_month": 2375,
+      "forecasts": 1180
+    },
+    "all_attendances": {
+      "indicators": [
+        "patient_days",
+        "consultations",
+        "discharges",
+        "beds",
+        "occupancy"
+      ],
+      "indicator_missing_share": {
+        "patient_days": 0.004166666666666667,
+        "consultations": 0.0,
+        "discharges": 0.002976190476190476,
+        "beds": 0.0035714285714285713,
+        "occupancy": 0.004761904761904762
+      },
+      "chosen": {
+        "Linear regression": {},
+        "Ridge regression": {
+          "alpha": 5402.657907026146
+        },
+        "Poisson GLM": {
+          "alpha": 99.06480208162196
+        },
+        "Random forest": {
+          "max_depth": 1,
+          "min_samples_leaf": 14,
+          "max_features": 0.40236862291136544
+        },
+        "Gradient boosting": {
+          "learning_rate": 0.013562549688509493,
+          "max_iter": 370,
+          "max_depth": 5,
+          "min_samples_leaf": 62,
+          "l2_regularization": 1.2239599998160708
+        },
+        "LSTM": {
+          "hidden": 6,
+          "epochs": 327,
+          "lr": 0.0012655144878785459,
+          "weight_decay": 0.003172384010166089
+        }
+      },
+      "training_rows_first_month": 2646,
+      "forecasts": 1248
+    }
+  },
+  "config": {
+    "seed": 220080995,
+    "data": {
+      "raw_dir": "data/raw",
+      "crosswalk": "data/crosswalk.csv",
+      "last_month": "2025-12",
+      "min_months_2013_2023": 130
+    },
+    "design": {
+      "targets": [
+        "emergency_cases",
+        "all_attendances"
+      ],
+      "development_year": 2022,
+      "evaluation_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "mase_scale_months": [
+        "2014-01",
+        "2022-12"
+      ],
+      "local_min_months": 24
+    },
+    "features": {
+      "target_lags": [
+        1,
+        2,
+        3,
+        12
+      ],
+      "indicators": [
+        "patient_days",
+        "consultations",
+        "discharges",
+        "beds",
+        "occupancy"
+      ],
+      "max_missing_share": 0.05
+    },
+    "tuning": {
+      "trials": 40,
+      "trials_slow": 20
+    },
+    "lstm": {
+      "window": 12,
+      "seeds": 5
+    },
+    "bootstrap": {
+      "reps": 1000,
+      "block_months": 3
+    },
+    "run": {
+      "workers": 6
+    }
+  },
+  "started": "2026-11-01T16:34:55+00:00",
+  "runtime_minutes": 52.3,
+  "git_commit": "e720bb49261e446075d33d8bdfc76ab67b88611e",
+  "code_sha256": "a3aa62d1a7d3ebca9747e91b6b52a23d01f1b20b449f0171bdb8f2c80e38474a",
+  "python": "3.12.11",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "optuna": "5.0.0",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2"
+  },
+  "data_sha256": {
+    "emergency_by_type.csv": "90365160d26f0e8cb9228dbaa87d81ef7b75c7e9f5002e4a9b2af063d66f0e31",
+    "emergency_by_triage.csv": "9dea9ee4b2fc7f000140d31a30afada587a4422928019bb7d9e7aa0e7b82c49e",
+    "inpatient_activity.csv": "820485fb7b14dfd511004148d4b6a4568cca4cfbd74a39a2b9f2ed87a319ee2a",
+    "occupancy_rate.csv": "fa9f399af34b7597e89274333fef75cd3f68807560b353b7d1feef09e70f1cf6",
+    "hospital_consultations.csv": "f3860caf0b3b2ed9a875826866d5af7c4593342244ef9c33f9866f292cb55c53"
+  },
+  "data_portal": {
+    "emergency_by_type": {
+      "portal_id": "atendimentos-por-tipo-de-urgencia-hospitalar-link",
+      "title": "Atendimentos por Tipo de Urgência Hospitalar",
+      "modified": "2026-08-31T16:34:04.042000+00:00",
+      "records": 6481
+    },
+    "emergency_by_triage": {
+      "portal_id": "atendimentos-em-urgencia-triagem-manchester",
+      "title": "Atendimentos em Urgência Hospitalar por Triagem de Manchester",
+      "modified": "2026-08-31T16:34:17.575000+00:00",
+      "records": 6420
+    },
+    "inpatient_activity": {
+      "portal_id": "atividade-de-internamento-hospitalar",
+      "title": "Atividade de Internamento Hospitalar",
+      "modified": "2026-08-31T16:33:44.840000+00:00",
+      "records": 17994
+    },
+    "occupancy_rate": {
+      "portal_id": "ocupacao-do-internamento",
+      "title": "Taxa de Ocupação Hospitalar",
+      "modified": "2026-08-31T16:34:25.582000+00:00",
+      "records": 7556
+    },
+    "hospital_consultations": {
+      "portal_id": "01_sica_evolucao-mensal-das-consultas-medicas-hospitalares",
+      "title": "Consultas Médicas Hospitalares",
+      "modified": "2026-08-31T16:33:58.673000+00:00",
+      "records": 7771
+    }
+  }
+}

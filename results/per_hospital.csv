@@ -1,0 +1,771 @@
+target,hospital,method,MAE,WAPE,median_actual
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Gradient boosting,365.2008756328304,5.794463259237568,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",LSTM,419.66112180272194,6.6585572868700185,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Last month,416.94444444444446,6.615453099037873,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Linear regression,419.62288799815366,6.657950649836501,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Local gradient boosting,584.0181209910577,9.266329219358058,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Local linear regression,456.39034472502016,7.241321861009694,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Poisson GLM,416.33031419926874,6.605708995506109,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Random forest,404.9429639776881,6.425031492023453,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Ridge regression,378.5856644237109,6.006833141284039,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Same month last year,606.7500000000001,9.627004799619206,6337.0
+emergency_cases,"Centro Hospitalar Barreiro/Montijo, EPE",Three-month mean,370.3888888888889,5.8767789222232505,6337.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Gradient boosting,615.1630358210701,5.362481606661499,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",LSTM,700.9057258305725,6.109915329606083,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Last month,982.25,8.562441582844606,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Linear regression,674.7866192316213,5.882230601227757,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Local gradient boosting,752.7677441406332,6.562005431055116,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Local linear regression,799.8941130520042,6.972814065125054,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Poisson GLM,672.9205202733659,5.865963496806409,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Random forest,644.9763560861119,5.622369428662066,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Ridge regression,637.5383535513998,5.557531085881184,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Same month last year,697.3055555555557,6.0785320283404936,11590.0
+emergency_cases,"Centro Hospitalar Entre Douro e Vouga, EPE",Three-month mean,723.1574074074074,6.303887051287639,11590.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Gradient boosting,320.7857383889605,4.342146723167786,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",LSTM,366.12568447106986,4.955866956797131,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Last month,440.1666666666666,5.958083607186095,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Linear regression,316.1445355097061,4.279323531666436,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Local gradient boosting,464.52823135033407,6.287841060848715,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Local linear regression,299.88721734375633,4.05926493069403,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Poisson GLM,321.03908513390365,4.345576017574404,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Random forest,335.99603120538467,4.548032818487824,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Ridge regression,314.000204103488,4.250297922125136,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Same month last year,463.9166666666667,6.279562938509088,7464.0
+emergency_cases,"Centro Hospitalar Médio Tejo, EPE",Three-month mean,402.33333333333326,5.44597267237684,7464.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Gradient boosting,197.09266165857102,6.276780831475797,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",LSTM,189.2768370058526,6.027871420290598,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Last month,238.75,7.603435921479817,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Linear regression,188.8834546954053,6.015343432059687,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Local gradient boosting,236.4040845741801,7.528725900045544,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Local linear regression,269.15541418990034,8.571752648009495,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Poisson GLM,188.64977344061188,6.007901419716764,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Random forest,187.54640240382213,5.972762525577088,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Ridge regression,173.75254318868102,5.53347153226928,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Same month last year,241.50000000000006,7.691014764554455,3175.0
+emergency_cases,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Three-month mean,219.9074074074074,7.003358663375825,3175.0
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Gradient boosting,528.7150184143787,6.816509924763683,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",LSTM,567.9549886629815,7.322415067101433,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Last month,723.0833333333334,9.322422375819217,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Linear regression,490.64107893937825,6.325637947862915,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Local gradient boosting,540.0139966889759,6.962183103822344,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Local linear regression,567.6301485112755,7.318227033773562,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Poisson GLM,496.2751087228189,6.398275226165341,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Random forest,596.8164757237331,7.694514603034914,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Ridge regression,496.24988817288795,6.397950067766345,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Same month last year,908.25,11.709701679618952,7711.5
+emergency_cases,"Centro Hospitalar Tondela-Viseu, EPE",Three-month mean,601.6018518518517,7.756210531342143,7711.5
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Gradient boosting,657.6293464570404,5.538912459921517,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",LSTM,867.034380153712,7.3026356826785,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Last month,1016.3448275862072,8.560209576142709,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Linear regression,757.0375406591594,6.376182403014581,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Local gradient boosting,901.6410700698905,7.594112069804546,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Local linear regression,795.2131238746149,6.697717952904567,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Poisson GLM,831.3065604156985,7.001716529695353,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Random forest,824.9551447546326,6.948221448411724,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Ridge regression,795.0102182670761,6.696008971388096,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Same month last year,1438.0689655172414,12.112199910546769,12672.0
+emergency_cases,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Three-month mean,1040.4827586206898,8.76351237533182,12672.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Gradient boosting,657.1247536351578,6.479351815178588,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",LSTM,648.983837575884,6.399081122354925,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Last month,791.4571428571429,7.8038899719408175,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Linear regression,692.5047659206069,6.828204214292502,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Local gradient boosting,721.7667464338516,7.1167318728617,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Local linear regression,638.0827811875266,6.291595018526789,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Poisson GLM,617.1556502502963,6.085250267283547,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Random forest,633.0883050282292,6.242348710288375,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Ridge regression,602.6876575374868,5.942593619018277,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Same month last year,904.6571428571428,8.920059498991447,10251.0
+emergency_cases,"Centro Hospitalar Tâmega e Sousa, EPE",Three-month mean,671.152380952381,6.617666392460457,10251.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Gradient boosting,181.58616355970506,4.564664647373024,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",LSTM,240.5379268204448,6.046578381224915,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Last month,318.5833333333333,8.00846303705721,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Linear regression,208.05784030062216,5.230102611407222,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Local gradient boosting,271.4911448851199,6.824672138218655,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Local linear regression,221.3148863223892,5.563354705718144,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Poisson GLM,209.26267799647218,5.260389500717821,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Random forest,235.6845052414696,5.924574361391866,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Ridge regression,213.07242949157828,5.356158019772796,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Same month last year,284.97222222222223,7.163555872104796,3987.0
+emergency_cases,"Centro Hospitalar Universitário Cova da Beira, EPE",Three-month mean,261.5925925925926,6.575844965354151,3987.0
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Gradient boosting,697.6717307876811,8.1443712959225,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",LSTM,840.2488122384029,9.80876536319057,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Last month,642.5277777777778,7.5006404290712645,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Linear regression,654.8424760840602,7.6443978309806075,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Local gradient boosting,824.2887990279737,9.622453853439689,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Local linear regression,696.8293489015944,8.13453762981494,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Poisson GLM,619.6834610206416,7.233964011694105,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Random forest,999.5613415665905,11.66852308832644,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Ridge regression,720.3442433280693,8.40904213206474,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Same month last year,2020.8333333333333,23.5904885744211,7069.5
+emergency_cases,"Centro Hospitalar Universitário Lisboa Central, EPE",Three-month mean,652.6574074074074,7.618890117503872,7069.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Gradient boosting,405.70367495464734,4.526679776341951,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",LSTM,309.3871076116966,3.4520179370900594,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Last month,565.0,6.304044630404463,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Linear regression,365.9421443709846,4.083036478337346,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Local gradient boosting,,0.0,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Local linear regression,,0.0,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Poisson GLM,396.536487210077,4.42439595213475,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Random forest,287.0612463933189,3.202914883049584,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Ridge regression,247.0686026271028,2.756692916341454,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Same month last year,694.0,7.743375174337517,8979.5
+emergency_cases,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Three-month mean,292.1666666666665,3.2598791259879105,8979.5
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Gradient boosting,429.7401877157134,4.253379400363373,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",LSTM,422.7739807959784,4.18443094765159,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Last month,529.8333333333334,5.244057339865723,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Linear regression,385.5209834173321,3.8157171615512655,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Local gradient boosting,475.82342932425024,4.709491060763599,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Local linear regression,309.4845044740389,3.0631415299058635,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Poisson GLM,390.10435892809875,3.8610813968238604,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Random forest,463.85156767688085,4.5909988387873595,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Ridge regression,377.78253779442076,3.739125429746333,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Same month last year,512.3611111111111,5.0711249676954635,10147.0
+emergency_cases,"Centro Hospitalar Universitário de São João, EPE",Three-month mean,397.04629629629625,3.929789640187027,10147.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Gradient boosting,1184.4109774795752,6.743113209579272,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",LSTM,1412.684323486188,8.0427237705415,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Last month,1461.25,8.319218890106606,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Linear regression,1223.52905478736,6.965821060859733,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Local gradient boosting,,0.0,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Local linear regression,,0.0,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Poisson GLM,927.7848589566584,5.2820840544650975,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Random forest,1360.9311507997218,7.74808153147481,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Ridge regression,1383.2599408622236,7.875204263437986,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Same month last year,460.75,2.623151482372365,17747.0
+emergency_cases,"Centro Hospitalar Universitário do Algarve,EPE",Three-month mean,1806.25,10.283380065187378,17747.0
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Gradient boosting,472.96323470854543,4.607358180268008,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",LSTM,492.5078564423927,4.797751568627627,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Last month,494.1388888888889,4.813640225785677,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Linear regression,440.3593984106863,4.289748816894069,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Local gradient boosting,527.063358107224,5.1343730258257425,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Local linear regression,514.6684078643184,5.013627963197655,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Poisson GLM,430.9605566238628,4.1981902613580315,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Random forest,453.4884483721309,4.41764509148777,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Ridge regression,443.17530365574595,4.317179879424077,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Same month last year,654.9722222222221,6.380393663713555,10350.5
+emergency_cases,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Three-month mean,457.47222222222234,4.456452913511964,10350.5
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Gradient boosting,431.87033691325047,5.127562037286581,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",LSTM,488.0715911241593,5.794835042419217,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Last month,510.8333333333333,6.065083390774081,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Linear regression,395.81192586540925,4.699443401180938,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Local gradient boosting,508.0639259406778,6.032202437861556,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Local linear regression,386.4948073948178,4.588821997293449,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Poisson GLM,370.5756391451024,4.399814983369233,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Random forest,545.6626682653484,6.478609304264206,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Ridge regression,445.43950962270225,5.288667741743301,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Same month last year,778.5833333333334,9.24405776835273,8470.0
+emergency_cases,"Centro Hospitalar de Leiria, EPE",Three-month mean,467.05555555555554,5.545313329661523,8470.0
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Gradient boosting,286.6833504130271,5.630472951226671,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",LSTM,316.83647787432983,6.222681631365077,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Last month,314.44444444444446,6.1757019951009005,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Linear regression,314.95171348509837,6.185664780202588,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Local gradient boosting,370.7493159054043,7.281532017411199,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Local linear regression,352.3467971193529,6.9201057814263605,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Poisson GLM,306.29379984684573,6.015622995480852,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Random forest,280.4839564056817,5.5087165945283605,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Ridge regression,284.2639829069201,5.582956472566202,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Same month last year,379.55555555555554,7.4544869311889315,5164.5
+emergency_cases,"Centro Hospitalar de Lisboa Ocidental, EPE",Three-month mean,319.57407407407413,6.276448134832523,5164.5
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Gradient boosting,262.04603318536806,4.44199596149068,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",LSTM,374.247832157782,6.34395162877945,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Last month,412.4,6.990676837389515,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Linear regression,317.51852555753044,5.38232153748084,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Local gradient boosting,394.72120720987044,6.691000001135957,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Local linear regression,365.5437900551954,6.196407628977766,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Poisson GLM,297.3997099555782,5.0412833749583426,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Random forest,356.5888545988565,6.044610684567129,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Ridge regression,331.96724712088115,5.627244775024018,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Same month last year,408.7142857142857,6.928199539895871,5896.0
+emergency_cases,"Centro Hospitalar de Setúbal, EPE",Three-month mean,378.50476190476195,6.416111716511281,5896.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Gradient boosting,516.1147807216621,5.101979422993957,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",LSTM,596.8057960659263,5.899639004320585,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Last month,613.1428571428571,6.061136703204833,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Linear regression,606.093252339292,5.991448835328355,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Local gradient boosting,678.5394223153985,6.707605167793771,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Local linear regression,654.3695896489013,6.468677716909201,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Poisson GLM,614.1669420140121,6.071260148870788,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Random forest,515.1489220946875,5.092431564601962,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Ridge regression,565.3283719080964,5.588473394768491,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Same month last year,798.3142857142857,7.891622582676899,10159.0
+emergency_cases,"Centro Hospitalar do Baixo Vouga, EPE",Three-month mean,597.0095238095239,5.901652926018922,10159.0
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Gradient boosting,283.05612060093677,4.30547260458759,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",LSTM,355.2945536075919,5.404267407710671,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Last month,381.6388888888889,5.80498233872467,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Linear regression,352.9796440463988,5.369056087507967,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Local gradient boosting,315.9600854309372,4.805963881218942,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Local linear regression,325.91600551874103,4.957400073803291,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Poisson GLM,318.2511492821573,4.840812492250022,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Random forest,318.2344894164162,4.840559084567502,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Ridge regression,303.4544394563383,4.615744655321274,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Same month last year,353.11111111111114,5.371055789349153,6540.5
+emergency_cases,"Centro Hospitalar do Médio Ave, EPE",Three-month mean,392.0833333333333,5.9638493129848404,6540.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Gradient boosting,305.32658747940616,4.00181933500272,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",LSTM,448.25231940012304,5.87510184928202,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Last month,497.8611111111112,6.525308644222684,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Linear regression,439.6575667147429,5.762453135130192,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Local gradient boosting,596.4553447683945,7.817552185234666,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Local linear regression,549.4919132713397,7.202017292729878,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Poisson GLM,421.134588318949,5.519678296233708,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Random forest,430.2929509399058,5.639714068146245,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Ridge regression,406.45697844066063,5.327303490333376,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Same month last year,608.0277777777778,7.969228416748887,7588.5
+emergency_cases,"Centro Hospitalar do Oeste, EPE",Three-month mean,462.2777777777779,6.058929111039107,7588.5
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Gradient boosting,467.82988272776424,3.0791674336059014,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",LSTM,769.4451536240127,5.0643418611282796,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Last month,831.4444444444445,5.472409417838899,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Linear regression,692.7592452555832,4.55960977713278,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Local gradient boosting,838.7654895054072,5.520595145950662,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Local linear regression,908.9600937566288,5.982602699134243,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Poisson GLM,645.340663037048,4.247509675138991,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Random forest,724.2490411422821,4.7668696328304625,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Ridge regression,625.3961926409568,4.116238959027216,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Same month last year,830.6388888888889,5.467107404170673,15160.0
+emergency_cases,"Centro Hospitalar e Universitário de Coimbra, EPE",Three-month mean,676.212962962963,4.450705289703246,15160.0
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Gradient boosting,169.4538711204015,4.4864343364744865,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",LSTM,208.50986258417925,5.520474692056844,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Last month,245.33333333333334,6.495407176424731,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Linear regression,183.84373943788523,4.86741825197934,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Local gradient boosting,221.8381724202915,5.873352950314029,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Local linear regression,190.4336939730715,5.041892863311521,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Poisson GLM,188.50196364103977,4.990748671484362,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Random forest,235.9196104200552,6.246170912697364,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Ridge regression,192.65045912126826,5.100583592599749,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Same month last year,247.77777777777777,6.560125907349253,3695.5
+emergency_cases,"Hospital Distrital da Figueira da Foz, EPE",Three-month mean,260.2037037037037,6.889112789548906,3695.5
+emergency_cases,"Hospital Distrital de Santarém, EPE",Gradient boosting,263.19419477734095,4.420480730410731,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",LSTM,311.703322674803,5.2352162731196765,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Last month,315.0555555555556,5.29151873399178,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Linear regression,312.06062876883675,5.241217411195198,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Local gradient boosting,302.92228934619374,5.087734340035818,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Local linear regression,322.13086095370187,5.41035209656171,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Poisson GLM,298.4490396123605,5.012603829397264,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Random forest,300.19013067487685,5.0418463417492365,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Ridge regression,287.1830137491263,4.823385179347376,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Same month last year,421.77777777777777,7.083972884582188,5986.0
+emergency_cases,"Hospital Distrital de Santarém, EPE",Three-month mean,342.52777777777777,5.752928717056307,5986.0
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Gradient boosting,298.6653787788058,7.0540693837090505,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",LSTM,289.88238724381836,6.846627088463253,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Last month,302.4166666666667,7.142669693351354,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Linear regression,271.00351333514544,6.400733804874123,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Local gradient boosting,324.5354302367232,7.665084757136132,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Local linear regression,284.5077121369874,6.719684584201458,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Poisson GLM,265.33015608543514,6.2667368352834005,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Random forest,287.8866517245899,6.799490534230777,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Ridge regression,261.87928250377325,6.185231902307959,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Same month last year,492.77777777777777,11.638739814462479,4311.5
+emergency_cases,"Hospital Espírito Santo de Évora, EPE",Three-month mean,281.50925925925935,6.648865211933537,4311.5
+emergency_cases,"Hospital Garcia de Orta, EPE",Gradient boosting,470.30308224262234,7.288821091557133,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",LSTM,490.3149457575271,7.598967672296641,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Last month,479.19444444444446,7.426620631462938,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Linear regression,458.71001011977165,7.109150084082459,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Local gradient boosting,433.68542426385693,6.721315651179515,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Local linear regression,452.6596504873636,7.015380788142673,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Poisson GLM,452.360908040342,7.010750837094062,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Random forest,439.04757991075417,6.804419068212097,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Ridge regression,428.88536397713983,6.646923664438251,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Same month last year,756.4444444444445,11.723478814909207,6378.0
+emergency_cases,"Hospital Garcia de Orta, EPE",Three-month mean,421.8981481481481,6.53863484382758,6378.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Gradient boosting,415.6711480329375,5.021867685477465,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",LSTM,491.98833626616334,5.943882175173462,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Last month,497.4999999999999,6.01047050137593,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Linear regression,486.4774377114566,5.877303093366145,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Local gradient boosting,594.8249064609886,7.18628654023612,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Local linear regression,529.2537116486795,6.394098133885651,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Poisson GLM,475.181998523125,5.740838964639406,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Random forest,501.84115071400186,6.062917452749871,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Ridge regression,453.6288099278403,5.480447398282519,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Same month last year,725.3055555555555,8.76266863547889,8323.0
+emergency_cases,"Hospital Professor Doutor Fernando Fonseca, EPE",Three-month mean,505.05555555555554,6.101751795422512,8323.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Gradient boosting,132.60307880669032,5.2287134844584235,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",LSTM,149.68513704621125,5.902281466914506,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Last month,170.41666666666666,6.71975289710618,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Linear regression,133.66467166395165,5.270573484525684,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Local gradient boosting,179.29497939509716,7.069836423824726,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Local linear regression,182.62542899358803,7.201160423852844,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Poisson GLM,134.8126598817387,5.315840167082076,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Random forest,162.22631340850958,6.39679651548374,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Ridge regression,132.5770050379005,5.2276853615242596,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Same month last year,230.88888888888883,9.104252009901638,2547.0
+emergency_cases,"Hospital Santa Maria Maior, EPE",Three-month mean,163.62037037037044,6.4517660116687505,2547.0
+emergency_cases,"Hospital de Cascais, PPP",Gradient boosting,422.2991664721856,7.0362499559219405,5758.5
+emergency_cases,"Hospital de Cascais, PPP",LSTM,554.6292735177221,9.241103253750149,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Last month,620.0882352941176,10.331765167107712,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Linear regression,569.0209950889825,9.48089475302627,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Local gradient boosting,479.6869240258904,7.992431351994646,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Local linear regression,602.6607845021497,10.041393057469906,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Poisson GLM,558.9500023745115,9.313094227547483,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Random forest,529.5564388291452,8.823345545521386,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Ridge regression,513.5826114620204,8.557193369454422,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Same month last year,483.02941176470586,8.048123101048711,5758.5
+emergency_cases,"Hospital de Cascais, PPP",Three-month mean,586.656862745098,9.774739455715638,5758.5
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Gradient boosting,310.86376610470813,6.274752050880226,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",LSTM,362.8841695318904,7.3247783604192485,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Last month,482.0285714285714,9.729695438790753,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Linear regression,357.88411825734397,7.22385285731993,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Local gradient boosting,350.7174775548218,7.079194977086549,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Local linear regression,497.523772040304,10.04246441484607,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Poisson GLM,363.903431041715,7.345352045571737,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Random forest,373.8138184320452,7.545392160834144,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Ridge regression,350.2082031299124,7.068915326993508,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Same month last year,478.9714285714286,9.667987335421028,4920.0
+emergency_cases,"Unidade Local de Saúde da Guarda, EPE",Three-month mean,408.8095238095238,8.251776751231759,4920.0
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Gradient boosting,204.16124185696742,6.246912334240642,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",LSTM,200.06687719162412,6.1216332318205495,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Last month,229.91666666666666,7.034975139178106,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Linear regression,179.34083398859997,5.487459116560791,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Local gradient boosting,213.64989199816625,6.537245431077289,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Local linear regression,167.9582461015675,5.139175436366011,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Poisson GLM,185.607738339531,5.6792134462820245,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Random forest,186.67757467190137,5.711948228454761,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Ridge regression,174.46256107627036,5.338194040836116,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Same month last year,236.25,7.228762058561047,3271.5
+emergency_cases,"Unidade Local de Saúde de Castelo Branco, EPE",Three-month mean,226.37037037037038,6.926465796892043,3271.5
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Gradient boosting,211.31337830893924,4.423738329963546,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",LSTM,237.72948125440766,4.976746038530327,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Last month,265.41666666666674,5.556363213444597,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Linear regression,189.96414898639875,3.9768030491730033,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Local gradient boosting,249.7946314690155,5.229323835015589,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Local linear regression,205.49585552750204,4.301951443020425,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Poisson GLM,192.6888958303812,4.033844241498982,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Random forest,235.97780563622908,4.940075598467273,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Ridge regression,191.7775567719787,4.014765820830537,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Same month last year,321.72222222222223,6.735091443026197,4795.0
+emergency_cases,"Unidade Local de Saúde de Matosinhos, EPE",Three-month mean,233.8148148148149,4.894794483373556,4795.0
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Gradient boosting,319.3316216937846,3.9126318447519006,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",LSTM,472.206076157231,5.785736223235057,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Last month,702.0555555555555,8.601982192937076,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Linear regression,459.47985032143504,5.629807298299501,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Local gradient boosting,526.9989514411955,6.457089556689573,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Local linear regression,629.3415557202063,7.711049093966096,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Poisson GLM,465.79432073344833,5.70717576524224,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Random forest,507.3658839845444,6.216534097341056,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Ridge regression,446.72305438327015,5.4735038111599525,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Same month last year,424.9444444444445,5.206659950445177,8095.5
+emergency_cases,"Unidade Local de Saúde do Alto Minho, EPE",Three-month mean,560.4444444444445,6.866882674871348,8095.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Gradient boosting,311.14253324060655,5.180408561916667,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",LSTM,342.17085306923144,5.697018657064916,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Last month,380.30555555555543,6.331947405663647,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Linear regression,313.9134222830628,5.226542843752577,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Local gradient boosting,361.30031225584946,6.015517105743929,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Local linear regression,355.5959921843894,5.920542277872186,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Poisson GLM,310.1164245503542,5.163324230214804,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Random forest,290.3265218895141,4.833829640979602,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Ridge regression,293.29088988483323,4.883185276108239,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Same month last year,464.72222222222223,7.73745380883448,6042.5
+emergency_cases,"Unidade Local de Saúde do Baixo Alentejo, EPE",Three-month mean,343.7962962962963,5.724081688025986,6042.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Gradient boosting,234.00223271711803,8.35371263374844,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",LSTM,392.08225950999,13.997056723372175,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Last month,295.3235294117647,10.542839143217135,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Linear regression,335.72114000670797,11.985004998139512,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Local gradient boosting,368.2632836715002,13.14673629234671,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Local linear regression,1154.7878257810567,41.22510087836615,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Poisson GLM,323.0814823559657,11.533778244543086,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Random forest,384.2589655075297,13.717770713204546,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Ridge regression,382.79036625058495,13.665342768290516,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Same month last year,698.6764705882352,24.9422511549769,2319.5
+emergency_cases,"Unidade Local de Saúde do Litoral Alentejano, EPE",Three-month mean,290.4411764705883,10.36854262914742,2319.5
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Gradient boosting,392.15728321486455,6.431912578810867,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",LSTM,421.8850104946504,6.919487720761121,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Last month,573.9444444444445,9.413469160888225,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Linear regression,384.74403791090265,6.31032527758959,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Local gradient boosting,443.151887119017,7.268293409516712,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Local linear regression,358.56500451436426,5.880953539740091,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Poisson GLM,380.0808068837132,6.233841949125568,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Random forest,386.8669567145769,6.345144032057718,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Ridge regression,381.0733167943867,6.250120460968373,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Same month last year,575.5833333333334,9.44034916671982,6115.0
+emergency_cases,"Unidade Local de Saúde do Nordeste, EPE",Three-month mean,484.29629629629625,7.943117655456033,6115.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Gradient boosting,254.76341849461122,6.0875368815916655,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",LSTM,294.41644696258356,7.03504054868778,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Last month,289.42857142857144,6.915855948114013,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Linear regression,286.1927232955602,6.838535801566552,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Local gradient boosting,267.065309272756,6.381488871511493,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Local linear regression,279.82325539085235,6.686338241119531,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Poisson GLM,290.91545699196837,6.951384874360056,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Random forest,232.30625856793898,5.55092613065565,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Ridge regression,275.9727126214357,6.594330050691413,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Same month last year,386.28571428571433,9.230244068953748,4166.0
+emergency_cases,"Unidade Local de Saúde do Norte Alentejano, EPE",Three-month mean,258.0380952380952,6.165784832451498,4166.0
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Gradient boosting,564.5117124735272,4.64314033751219,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",LSTM,723.8775249603168,5.953933038580402,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Last month,699.638888888889,5.754568904262636,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Linear regression,711.2113792813329,5.849753283540061,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Local gradient boosting,737.5626721813624,6.066494138169296,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Local linear regression,900.7429321569549,7.408660882697083,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Poisson GLM,699.8197681022042,5.756056645886067,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Random forest,668.6502741238754,5.499685818509463,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Ridge regression,625.4070172026446,5.144007617154544,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Same month last year,1068.4444444444446,8.788015179797437,11864.5
+all_attendances,"Centro Hospitalar Barreiro/Montijo, EPE",Three-month mean,657.4629629629629,5.4076695599062035,11864.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Gradient boosting,1105.6476039987615,6.658288250430396,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",LSTM,1330.715937965832,8.013665712631786,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Last month,1473.527777777778,8.873688735883682,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Linear regression,1182.5928594592324,7.12165803344798,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Local gradient boosting,1504.5009230295805,9.060211212270454,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Local linear regression,1379.807031517365,8.30929575805747,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Poisson GLM,1163.3892700045285,7.006012656412925,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Random forest,1334.549686717016,8.036752819385143,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Ridge regression,1250.7559712976697,7.5321411250091765,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Same month last year,2033.7222222222222,12.247219392406503,16232.5
+all_attendances,"Centro Hospitalar Entre Douro e Vouga, EPE",Three-month mean,1140.1203703703707,6.865885693288125,16232.5
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Gradient boosting,528.6753355621319,4.1523353405759655,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",LSTM,719.6239977476496,5.652089206312046,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Last month,926.4166666666666,7.27628547491884,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Linear regression,687.9563732001302,5.4033645397434045,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Local gradient boosting,723.9130220037734,5.685776170309247,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Local linear regression,681.8201517326843,5.355169272169999,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Poisson GLM,683.634882025613,5.369422573245469,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Random forest,706.0312830980688,5.545328959299944,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Ridge regression,694.9221795927128,5.458075554451091,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Same month last year,915.8055555555555,7.1929434146682025,12824.0
+all_attendances,"Centro Hospitalar Médio Tejo, EPE",Three-month mean,821.8055555555555,6.454646210772506,12824.0
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Gradient boosting,287.91043834661315,5.064387657812017,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",LSTM,317.4273477920503,5.583594508215484,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Last month,318.1666666666667,5.596599237760188,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Linear regression,331.10102351396534,5.824116508600973,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Local gradient boosting,296.5223841189839,5.215873071574035,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Local linear regression,373.0456191486904,6.561928217215311,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Poisson GLM,327.14767547669766,5.75457652553558,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Random forest,290.8153445009318,5.1154853913972165,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Ridge regression,312.7416681033698,5.501172701906241,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Same month last year,399.3888888888889,7.025310270692857,5617.5
+all_attendances,"Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE",Three-month mean,363.3981481481481,6.392227759861885,5617.5
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Gradient boosting,551.5306189826483,3.967227786910781,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",LSTM,655.3998700743197,4.714372124783808,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Last month,849.6111111111111,6.111357542189666,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Linear regression,540.0378073715638,3.8845585750774854,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Local gradient boosting,665.551702029235,4.787395504508182,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Local linear regression,600.0594667454227,4.316301776069121,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Poisson GLM,571.3447989777635,4.109753628171365,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Random forest,686.7054656512167,4.93955713606668,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Ridge regression,624.1676827093174,4.4897151478257635,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Same month last year,915.8055555555555,6.587502347755546,13911.0
+all_attendances,"Centro Hospitalar Tondela-Viseu, EPE",Three-month mean,778.1018518518517,5.596982617950572,13911.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Gradient boosting,849.4342190698665,4.725206762968059,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",LSTM,1181.9565092520204,6.574951615638171,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Last month,1419.7428571428572,7.897702258325479,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Linear regression,1069.4658753587137,5.949192148795339,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Local gradient boosting,1310.6367880144646,7.290770345115215,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Local linear regression,1374.5803124774664,7.646473432484877,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Poisson GLM,1129.1336371334553,6.281110153909265,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Random forest,1255.3420880626866,6.98317867491557,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Ridge regression,1220.1686450964878,6.7875169193028215,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Same month last year,1850.5142857142857,10.293984421066686,18308.0
+all_attendances,"Centro Hospitalar Trás-os-Montes e Alto Douro, EPE",Three-month mean,1354.114285714286,7.532625643095891,18308.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Gradient boosting,880.6776044246493,5.090963730021804,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",LSTM,1119.7425920517126,6.4729350382653115,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Last month,1070.258064516129,6.186878104814046,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Linear regression,1022.3436103046892,5.909897348963451,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Local gradient boosting,1214.7544525102394,7.0221734123150945,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Local linear regression,941.7560802789745,5.444042204706677,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Poisson GLM,975.1119868275183,5.636863856543244,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Random forest,1140.3161068865104,6.591865072703337,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Ridge regression,1019.2714184798156,5.8921378225788565,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Same month last year,1399.8387096774193,8.09209643011651,17957.0
+all_attendances,"Centro Hospitalar Tâmega e Sousa, EPE",Three-month mean,1242.6344086021502,7.183340046444784,17957.0
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Gradient boosting,268.10903760154605,4.608686167462795,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",LSTM,328.5368200639057,5.647415363822874,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Last month,483.97222222222223,8.319287204732868,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Linear regression,315.23654221573634,5.418788954617797,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Local gradient boosting,338.86085078319525,5.82488128587494,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Local linear regression,328.11551552898516,5.640173308874829,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Poisson GLM,321.90065536885845,5.533342370578527,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Random forest,327.6036933006078,5.6313752913024855,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Ridge regression,326.73236404738395,5.616397493043381,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Same month last year,448.55555555555554,7.710488996270812,5772.5
+all_attendances,"Centro Hospitalar Universitário Cova da Beira, EPE",Three-month mean,394.19444444444457,6.776043432380427,5772.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Gradient boosting,1029.905821881387,5.094025457031365,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",LSTM,1059.4665078273258,5.240235803197622,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Last month,1313.5,6.49671289903757,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Linear regression,1269.2268721535975,6.277733225828234,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Local gradient boosting,1109.8899117268872,5.489635406187848,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Local linear regression,1298.9305184611103,6.424650669387021,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Poisson GLM,1199.692559212365,5.933809002142645,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Random forest,1103.294829590177,5.457015417464759,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Ridge regression,965.5030691508808,4.775482484516856,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Same month last year,1682.0833333333337,8.319765884219857,20138.5
+all_attendances,"Centro Hospitalar Universitário Lisboa Central, EPE",Three-month mean,1150.9814814814813,5.692878749367424,20138.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Gradient boosting,804.5050838246118,5.062566404937383,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",LSTM,982.6046730781594,6.1833063672030795,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Last month,889.7777777777778,5.5991679558107625,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Linear regression,988.1970392153507,6.218497847654217,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Local gradient boosting,1040.4246790431785,6.547154434315605,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Local linear regression,1063.8489596532804,6.694558072230192,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Poisson GLM,949.0406725038956,5.972095791733788,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Random forest,1003.6684435503618,6.3158558549539014,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Ridge regression,904.2211119261906,5.690056552670121,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Same month last year,1311.0,8.249823015810588,15615.5
+all_attendances,"Centro Hospitalar Universitário de Lisboa Norte, EPE",Three-month mean,990.9259259259258,6.235670107297575,15615.5
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Gradient boosting,717.3088345733975,3.298898546800162,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",LSTM,1038.3509651689055,4.775369164526508,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Last month,1117.3055555555557,5.138480799202841,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Linear regression,1163.5080468982571,5.350965748784749,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Local gradient boosting,1035.2208260940138,4.760973675794539,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Local linear regression,1153.4260346878775,5.304598641861518,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Poisson GLM,1085.4786981714033,4.992109294331806,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Random forest,1012.3768380683749,4.655914327200682,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Ridge regression,1022.4311555521157,4.702154066260784,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Same month last year,977.0833333333335,4.493599734280386,21679.0
+all_attendances,"Centro Hospitalar Universitário de São João, EPE",Three-month mean,1201.8703703703702,5.527393818612296,21679.0
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Gradient boosting,1456.1282008018661,4.623318221927887,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",LSTM,1878.2872455111813,5.963705423330508,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Last month,2339.8333333333335,7.429149494060402,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Linear regression,1772.9926898121032,5.629387169096251,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Local gradient boosting,2120.8598419196715,6.733891938843459,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Local linear regression,1921.805498376112,6.101879199064061,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Poisson GLM,1850.8537029639515,5.876601831022636,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Random forest,2276.107245559559,7.226814299498261,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Ridge regression,2077.8566101136585,6.5973533942970075,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Same month last year,1456.388888888889,4.62414592650933,31265.5
+all_attendances,"Centro Hospitalar Universitário do Algarve,EPE",Three-month mean,2567.018518518518,8.15047980401547,31265.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Gradient boosting,579.8471242153431,3.795045591050994,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",LSTM,719.6227573664099,4.709864132307254,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Last month,800.9166666666665,5.241925220799713,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Linear regression,679.1699461009123,4.445104238487843,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Local gradient boosting,792.362571891929,5.185939464719214,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Local linear regression,777.8608724566888,5.091027188351664,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Poisson GLM,636.3950939106926,4.16514680241015,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Random forest,751.574439667334,4.918984926355981,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Ridge regression,673.5692647073525,4.408448298772228,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Same month last year,1037.7222222222224,6.791795595277487,14980.5
+all_attendances,"Centro Hospitalar Vila Nova de Gaia/Espinho, EPE",Three-month mean,699.175925925926,4.576041518951748,14980.5
+all_attendances,"Centro Hospitalar de Leiria, EPE",Gradient boosting,596.0717890231244,4.463712657068665,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",LSTM,722.3292985474619,5.409198173565554,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Last month,806.0833333333334,6.036394346977747,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Linear regression,626.5174391896219,4.69170639289636,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Local gradient boosting,772.1673256138276,5.782412669396755,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Local linear regression,633.7740424342379,4.7460478201318335,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Poisson GLM,581.3118279134757,4.353181968590764,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Random forest,839.77777213321,6.288716794900206,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Ridge regression,703.9280890704009,5.271399819137909,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Same month last year,1237.3888888888891,9.266247030582402,13195.0
+all_attendances,"Centro Hospitalar de Leiria, EPE",Three-month mean,718.2592592592591,5.37871948589726,13195.0
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Gradient boosting,494.5202593064154,4.384779103827216,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",LSTM,609.113143068414,5.400843608184711,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Last month,753.7499999999999,6.6833000009851915,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Linear regression,674.4144447122578,5.979852814606781,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Local gradient boosting,552.2447346603063,4.8966066145264255,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Local linear regression,643.6195577284177,5.706802773864576,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Poisson GLM,664.0306383819399,5.887782376321349,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Random forest,536.2863946893493,4.755108274833398,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Ridge regression,576.7054522373579,5.113493266343085,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Same month last year,709.9444444444445,6.294887835827512,11236.5
+all_attendances,"Centro Hospitalar de Lisboa Ocidental, EPE",Three-month mean,685.3148148148147,6.07650348593966,11236.5
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Gradient boosting,578.1486247426056,5.850251778329045,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",LSTM,679.9552586642051,6.880427092523888,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Last month,732.3142857142857,7.410244994015369,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Linear regression,603.0842623012196,6.10257402165531,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Local gradient boosting,683.9490243821343,6.9208397718828465,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Local linear regression,663.9790362293388,6.718764641537055,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Poisson GLM,570.2884895493177,5.770715534663478,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Random forest,646.0482012665976,6.537323581853823,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Ridge regression,618.7502955526489,6.261097686620076,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Same month last year,1059.0,10.715958437172942,9894.0
+all_attendances,"Centro Hospitalar de Setúbal, EPE",Three-month mean,668.3904761904763,6.763403741887983,9894.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Gradient boosting,633.1907509759873,4.379310564516743,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",LSTM,894.0090838498444,6.183197432436964,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Last month,929.6857142857143,6.429946211273895,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Linear regression,820.4933124549462,5.674743394168037,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Local gradient boosting,932.0662463969566,6.446410585410545,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Local linear regression,955.9675762636621,6.611718348086997,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Poisson GLM,798.0432982450667,5.519473304939263,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Random forest,874.9689394159186,6.051510882150354,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Ridge regression,877.3519140636486,6.067992149499402,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Same month last year,1230.857142857143,8.512925498069375,14410.0
+all_attendances,"Centro Hospitalar do Baixo Vouga, EPE",Three-month mean,930.3714285714286,6.434688788153043,14410.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Gradient boosting,413.59986048583215,4.121344933981942,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",LSTM,605.1596148394326,6.030155595167066,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Last month,579.7777777777778,5.777236492471213,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Linear regression,584.308546072409,5.822383652182994,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Local gradient boosting,593.7031137430783,5.915996483268054,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Local linear regression,599.7244025041732,5.975996039124844,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Poisson GLM,541.306602798782,5.393887760395304,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Random forest,565.5931664322379,5.6358929338907675,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Ridge regression,558.6602667812567,5.56680956712944,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Same month last year,925.3333333333334,9.220549158547387,10211.0
+all_attendances,"Centro Hospitalar do Médio Ave, EPE",Three-month mean,621.3703703703704,6.191688810156481,10211.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Gradient boosting,832.1374602233483,6.077655962337526,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",LSTM,1016.243965855158,7.422308805340135,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Last month,986.25,7.20324282871072,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Linear regression,994.8387601030198,7.265972283331348,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Local gradient boosting,1091.3876125131349,7.9711330729317655,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Local linear regression,1181.151255155462,8.626736941263623,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Poisson GLM,972.8778459977738,7.105577051858044,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Random forest,1069.1098003598195,7.80842332324078,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Ridge regression,1003.5114523753384,7.329314750673496,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Same month last year,1646.638888888889,12.026504200623652,13694.0
+all_attendances,"Centro Hospitalar do Oeste, EPE",Three-month mean,1025.5092592592594,7.489979434763703,13694.0
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Gradient boosting,893.3568704617538,3.9767739934517436,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",LSTM,1374.6346858017976,6.119179971345317,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Last month,1230.138888888889,5.475957597033325,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Linear regression,1054.2180589332238,4.692846832896557,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Local gradient boosting,1439.0173387395162,6.405779054307327,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Local linear regression,1029.0888564278275,4.580984303705968,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Poisson GLM,985.5607176087271,4.387218994272926,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Random forest,1381.036863690576,6.147679236724434,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Ridge regression,1234.765000953513,5.496550713577985,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Same month last year,2340.472222222222,10.418601315416888,22640.5
+all_attendances,"Centro Hospitalar e Universitário de Coimbra, EPE",Three-month mean,1126.3796296296298,5.014073732426382,22640.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Gradient boosting,248.3864268792163,4.306884903429737,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",LSTM,342.1932803668633,5.933444479169574,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Last month,380.19444444444446,6.592363897331169,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Linear regression,317.0698691564746,5.497818258267831,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Local gradient boosting,377.1424522361116,6.539444020296802,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Local linear regression,327.6959370321552,5.682068468279679,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Poisson GLM,319.00472870695097,5.531367665507606,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Random forest,344.509801049394,5.973611681868318,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Ridge regression,327.3937173671075,5.676828144445292,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Same month last year,445.22222222222223,7.7199100275023,5674.5
+all_attendances,"Hospital Distrital da Figueira da Foz, EPE",Three-month mean,383.1111111111111,6.642937303425987,5674.5
+all_attendances,"Hospital Distrital de Santarém, EPE",Gradient boosting,496.095872021657,5.296805623440612,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",LSTM,608.8362078428819,6.500531915967348,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Last month,618.9166666666665,6.608160771589741,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Linear regression,620.5394699595655,6.625487409629556,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Local gradient boosting,595.0956213282586,6.353823950784258,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Local linear regression,670.247526911257,7.156219331503986,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Poisson GLM,605.4072535551319,6.463921040170579,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Random forest,595.9627903954233,6.363082697430775,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Ridge regression,582.279279852523,6.216984131247021,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Same month last year,914.6666666666666,9.765877558767876,9428.0
+all_attendances,"Hospital Distrital de Santarém, EPE",Three-month mean,591.3888888888889,6.3142472432631225,9428.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Gradient boosting,281.66662174385914,5.037632403198912,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",LSTM,356.21588119605076,6.370952491769296,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Last month,329.2500000000001,5.888665325285046,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Linear regression,332.4719571810181,5.946290313990935,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Local gradient boosting,365.60150049533917,6.538815121758804,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Local linear regression,334.606494971485,5.984466710869395,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Poisson GLM,330.03094312635454,5.9026325620631255,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Random forest,372.4257970458732,6.660868268202516,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Ridge regression,340.8286441868495,6.095750399049399,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Same month last year,518.4722222222222,9.272921479494249,5666.0
+all_attendances,"Hospital Espírito Santo de Évora, EPE",Three-month mean,386.02777777777777,6.904140894751223,5666.0
+all_attendances,"Hospital Garcia de Orta, EPE",Gradient boosting,869.5533514741974,7.300303555029024,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",LSTM,819.8029774459428,6.8826260982441685,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Last month,1058.4722222222222,8.886365067408576,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Linear regression,930.8896234952958,7.815249997278622,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Local gradient boosting,842.1860659406798,7.0705425041019945,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Local linear regression,1049.4582175570895,8.810688318891245,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Poisson GLM,901.2052079052901,7.566035565187381,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Random forest,829.7522754590889,6.9661550680679,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Ridge regression,802.6048180392584,6.738239576078829,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Same month last year,1211.5,10.171104213356717,11838.5
+all_attendances,"Hospital Garcia de Orta, EPE",Three-month mean,854.4814814814815,7.173768218350463,11838.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Gradient boosting,934.5208720900656,4.653312502367596,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",LSTM,1305.9850803128272,6.502965191706851,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Last month,1252.4444444444443,6.236367282862023,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Linear regression,1118.6497225129438,5.570155675493402,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Local gradient boosting,1288.6807123496994,6.416800576027051,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Local linear regression,1225.5414281329774,6.102407575923039,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Poisson GLM,1063.8613615535833,5.297344898708686,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Random forest,1275.3359655412619,6.3503523253574325,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Ridge regression,1129.4414170625596,5.623891369012102,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Same month last year,1960.1666666666667,9.760368472374946,20494.5
+all_attendances,"Hospital Professor Doutor Fernando Fonseca, EPE",Three-month mean,1199.0462962962965,5.9704788711614585,20494.5
+all_attendances,"Hospital Santa Maria Maior, EPE",Gradient boosting,271.11484361816343,5.0398037654736285,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",LSTM,276.15368776050974,5.133471767355508,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Last month,295.4444444444444,5.492071196575458,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Linear regression,282.4849930789769,5.251165568102596,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Local gradient boosting,295.7145800207486,5.497092796560459,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Local linear regression,345.1080882191322,6.41527781839852,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Poisson GLM,302.11684333670473,5.616105648592835,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Random forest,291.74976577179035,5.423390134195555,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Ridge regression,258.4386540600756,4.804163742912987,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Same month last year,446.0277777777777,8.291292516304262,5306.0
+all_attendances,"Hospital Santa Maria Maior, EPE",Three-month mean,277.69444444444457,5.162113177149764,5306.0
+all_attendances,"Hospital de Cascais, PPP",Gradient boosting,806.147885659154,6.493555715999227,12321.0
+all_attendances,"Hospital de Cascais, PPP",LSTM,961.9499093289731,7.748547683804449,12321.0
+all_attendances,"Hospital de Cascais, PPP",Last month,1018.25,8.202047323376405,12321.0
+all_attendances,"Hospital de Cascais, PPP",Linear regression,1059.440526133734,8.533838774025714,12321.0
+all_attendances,"Hospital de Cascais, PPP",Local gradient boosting,952.1964671613833,7.66998328977117,12321.0
+all_attendances,"Hospital de Cascais, PPP",Local linear regression,1122.822542259229,9.044383626186105,12321.0
+all_attendances,"Hospital de Cascais, PPP",Poisson GLM,1043.2359932025302,8.403310567833772,12321.0
+all_attendances,"Hospital de Cascais, PPP",Random forest,905.7239964780711,7.295645549747846,12321.0
+all_attendances,"Hospital de Cascais, PPP",Ridge regression,931.3923007772979,7.502404839286844,12321.0
+all_attendances,"Hospital de Cascais, PPP",Same month last year,1275.9444444444443,10.277787100743971,12321.0
+all_attendances,"Hospital de Cascais, PPP",Three-month mean,935.8148148148147,7.538028379109097,12321.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Gradient boosting,512.3297548181563,6.246291533096044,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",LSTM,593.3350082796244,7.233902391286895,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Last month,846.9428571428572,10.325873029696073,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Linear regression,658.043370414495,8.022822594969025,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Local gradient boosting,616.7200828564835,7.519011721667481,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Local linear regression,660.5992694911472,8.053983952691858,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Poisson GLM,692.18386171528,8.439061276681983,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Random forest,599.6527242659947,7.310927579660304,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Ridge regression,621.4787718780983,7.577029353212032,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Same month last year,800.6857142857143,9.761908908821736,8201.0
+all_attendances,"Unidade Local de Saúde da Guarda, EPE",Three-month mean,709.0761904761903,8.645011466225432,8201.0
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Gradient boosting,252.5847366208709,4.332602986707017,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",LSTM,319.64434854722117,5.4828810233233884,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Last month,407.38888888888897,6.987969029184041,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Linear regression,295.32201449915414,5.06567839045601,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Local gradient boosting,326.4424275007483,5.599488929137315,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Local linear regression,301.1042610533166,5.164861654756114,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Poisson GLM,302.0513614885845,5.181107332263987,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Random forest,297.55894347675917,5.104048583758584,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Ridge regression,287.79115129742354,4.9365009871148295,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Same month last year,398.3333333333334,6.832638475282908,5898.5
+all_attendances,"Unidade Local de Saúde de Castelo Branco, EPE",Three-month mean,378.7129629629629,6.496088941830454,5898.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Gradient boosting,333.7112298467531,4.477609083160561,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",LSTM,351.5525288538525,4.716996779302094,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Last month,416.3611111111111,5.586573439084024,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Linear regression,343.3438717072244,4.606856171156628,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Local gradient boosting,391.76448043606405,5.256545297758627,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Local linear regression,313.7616013960249,4.209932632482891,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Poisson GLM,344.26074506484224,4.6191584256419285,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Random forest,379.4774551780554,5.091682713045648,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Ridge regression,358.0683536388902,4.804423613140336,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Same month last year,431.2777777777779,5.786719542012047,7436.5
+all_attendances,"Unidade Local de Saúde de Matosinhos, EPE",Three-month mean,407.2500000000001,5.46432405033097,7436.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Gradient boosting,656.722322829168,4.820619169074402,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",LSTM,891.7220458923942,6.545616371614218,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Last month,1189.111111111111,8.728577691233292,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Linear regression,919.9842707704122,6.7530730367398,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Local gradient boosting,1003.5129365570659,7.36620871594694,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Local linear regression,1147.5668348053503,8.423625159907552,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Poisson GLM,933.8186984867223,6.854623578154496,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Random forest,983.024655313065,7.215816079861824,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Ridge regression,933.3749906920946,6.851366575573808,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Same month last year,1212.6944444444443,8.901689316627076,13589.5
+all_attendances,"Unidade Local de Saúde do Alto Minho, EPE",Three-month mean,1076.2037037037035,7.899789642528231,13589.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Gradient boosting,413.8189552797917,4.35292159328441,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",LSTM,566.3443661242169,5.957321647748753,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Last month,742.1944444444445,7.807071624966032,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Linear regression,586.8241039543789,6.172746030533349,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Local gradient boosting,538.0876695776689,5.660092187901531,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Local linear regression,571.8400079972287,6.015129773434578,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Poisson GLM,585.4203207633535,6.157979770828372,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Random forest,532.175257787651,5.5979000997412465,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Ridge regression,545.8276287366571,5.741508070196048,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Same month last year,672.1666666666665,7.070456198994274,9445.5
+all_attendances,"Unidade Local de Saúde do Baixo Alentejo, EPE",Three-month mean,679.3703703703704,7.14623126198595,9445.5
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Gradient boosting,410.10783998733257,5.0690785935258305,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",LSTM,547.1492769058432,6.762959437966892,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Last month,804.9411764705883,9.949358897456312,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Linear regression,568.375927109994,7.025328375282123,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Local gradient boosting,625.2964414790144,7.728886153961492,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Local linear regression,682.2333990630426,8.432647176619826,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Poisson GLM,593.6032571105915,7.337147136127541,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Random forest,628.3915208533923,7.767142434559314,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Ridge regression,624.2181956419003,7.715558652366684,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Same month last year,827.4411764705883,10.227466890607221,7944.0
+all_attendances,"Unidade Local de Saúde do Litoral Alentejano, EPE",Three-month mean,671.9509803921568,8.305552829006603,7944.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Gradient boosting,404.1452290282003,4.694298865247185,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",LSTM,547.7908763681576,6.362797095269855,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Last month,754.4444444444445,8.763156026766989,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Linear regression,552.6620698820395,6.419377840363891,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Local gradient boosting,557.5884473388321,6.476599567713757,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Local linear regression,499.7834397184949,5.805172659297081,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Poisson GLM,551.5383404908272,6.406325300763962,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Random forest,610.2826050607689,7.0886620319770275,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Ridge regression,550.2295215433099,6.391122876341143,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Same month last year,549.6666666666666,6.384585105215949,8649.0
+all_attendances,"Unidade Local de Saúde do Nordeste, EPE",Three-month mean,662.4907407407406,7.6950791673926275,8649.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Gradient boosting,339.35153822143405,4.531419571077103,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",LSTM,383.13082214267484,5.116011893858921,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Last month,521.9428571428573,6.969592919003474,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Linear regression,439.2720959027229,5.865675997327573,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Local gradient boosting,397.2281689644674,5.304256195397488,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Local linear regression,487.20319104177696,6.505708170791727,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Poisson GLM,450.9152256126548,6.021148714830765,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Random forest,400.8947640831004,5.353216871889098,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Ridge regression,397.9668717975318,5.314120221629702,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Same month last year,560.2,7.480447140513525,7543.0
+all_attendances,"Unidade Local de Saúde do Norte Alentejano, EPE",Three-month mean,453.3238095238096,6.053310950873044,7543.0
