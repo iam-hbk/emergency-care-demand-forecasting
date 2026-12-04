@@ -5,3 +5,5 @@ __pycache__/
 .pytest_cache/
 results-quick/
 .DS_Store
+results-check/
+results-before-fix/

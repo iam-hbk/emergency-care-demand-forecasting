@@ -8,6 +8,8 @@ crosswalk = "data/crosswalk.csv"
 last_month = "2025-12"
 # A hospital is kept if it reports total attendances from January 2013
 # in at least this many of the 132 months up to December 2023.
+# The rule looks at whether a month was reported, never at its value. It reaches into
+# the first evaluation year: one hospital that stopped reporting in 2023 is left out.
 min_months_2013_2023 = 130
 
 [design]
@@ -16,6 +18,8 @@ development_year = 2022
 evaluation_years = [2023, 2024, 2025]
 # MASE scale: each hospital's seasonal naive error over these months (before evaluation)
 mase_scale_months = ["2014-01", "2022-12"]
+# The pandemic years inflate that scale, so a second MASE uses the years before them
+mase_scale_months_before_pandemic = ["2014-01", "2019-12"]
 # Local (one hospital at a time) models need this much history
 local_min_months = 24
 
@@ -32,6 +36,13 @@ trials_slow = 20   # random forest and LSTM
 [lstm]
 window = 12
 seeds = 5
+
+[explain]
+# permutation SHAP (Poisson GLM and LSTM): training rows used as the background, and input orderings per forecast
+shap_background = 50
+shap_permutations = 10
+# LIME: perturbed copies of each forecast's inputs
+lime_samples = 2000
 
 [bootstrap]
 reps = 1000

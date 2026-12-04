@@ -109,14 +109,20 @@ def ytd_to_monthly(df: pd.DataFrame, columns: list[str]) -> pd.DataFrame:
 
     Expects a complete month grid per hospital, so a missing month gives a missing
     difference instead of silently adding two months together. A negative or zero
-    difference means the running total was revised or not updated; both become missing.
+    difference means the running total was revised or not updated, and becomes missing.
+    The months on either side of it in the same year become missing too: one of them
+    holds activity that belongs to another month (a count two to six times the usual
+    one in 9 of the 11 such faults in emergency cases), and the totals do not say which.
     """
     out = df.copy()
-    previous = df.groupby(["hospital", df.month.dt.year])[columns].shift(1)
+    year = [df.hospital, df.month.dt.year]
+    previous = df.groupby(year)[columns].shift(1)
     monthly = df[columns] - previous
     january = df.month.dt.month == 1
     monthly[january] = df.loc[january, columns]
-    out[columns] = monthly.where(monthly > 0)
+    fault = monthly.notna() & (monthly <= 0)
+    beside = fault.groupby(year).shift(1, fill_value=False) | fault.groupby(year).shift(-1, fill_value=False)
+    out[columns] = monthly.where((monthly > 0) & ~beside)
     return out
 
 

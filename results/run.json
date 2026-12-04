@@ -1,6 +1,14 @@
 {
   "targets": {
     "emergency_cases": {
+      "reference_benchmark": "Last month, day-adjusted",
+      "benchmark_development_MAE": {
+        "Last month": 554.234375,
+        "Three-month mean": 537.2387152777778,
+        "Same month last year": 1134.9166666666667,
+        "Last month, day-adjusted": 480.1195272497439,
+        "Three-month mean, day-adjusted": 508.6421684321129
+      },
       "indicators": [
         "patient_days",
         "consultations",
@@ -9,43 +17,76 @@
         "occupancy"
       ],
       "indicator_missing_share": {
-        "patient_days": 0.004361370716510903,
+        "patient_days": 0.004366812227074236,
         "consultations": 0.0,
-        "discharges": 0.003115264797507788,
-        "beds": 0.003738317757009346,
-        "occupancy": 0.004984423676012461
+        "discharges": 0.014348097317529632,
+        "beds": 0.0037429819089207735,
+        "occupancy": 0.004990642545227698
       },
       "chosen": {
         "Linear regression": {},
+        "Linear regression, daily rate": {},
         "Ridge regression": {
-          "alpha": 3086.8211168686225
+          "alpha": 2705.5159466221594
         },
         "Poisson GLM": {
-          "alpha": 24.7730860096581
+          "alpha": 40.3649585105196
         },
         "Random forest": {
+          "max_depth": 1,
+          "min_samples_leaf": 92,
+          "max_features": 0.7283496279739625
+        },
+        "Gradient boosting": {
+          "learning_rate": 0.012650563944277386,
+          "max_iter": 530,
+          "max_depth": 8,
+          "min_samples_leaf": 54,
+          "l2_regularization": 0.006108403116272914
+        },
+        "LSTM": {
+          "hidden": 20,
+          "epochs": 307,
+          "lr": 0.005397119626232315,
+          "weight_decay": 2.912521361298023e-06
+        },
+        "Ridge regression, daily rate": {
+          "alpha": 1152.7980149068064
+        },
+        "Poisson GLM, daily rate": {
+          "alpha": 1.044439505633723e-06
+        },
+        "Random forest, daily rate": {
           "max_depth": 1,
           "min_samples_leaf": 90,
           "max_features": 0.9134093016183442
         },
-        "Gradient boosting": {
-          "learning_rate": 0.03238470483243157,
-          "max_iter": 486,
-          "max_depth": 8,
-          "min_samples_leaf": 44,
-          "l2_regularization": 0.241388402146106
+        "Gradient boosting, daily rate": {
+          "learning_rate": 0.019525717869072964,
+          "max_iter": 60,
+          "max_depth": 7,
+          "min_samples_leaf": 250,
+          "l2_regularization": 0.002134724413019003
         },
-        "LSTM": {
-          "hidden": 11,
-          "epochs": 278,
-          "lr": 0.008627501155708475,
-          "weight_decay": 1.5077966177925297e-06
+        "LSTM, daily rate": {
+          "hidden": 28,
+          "epochs": 393,
+          "lr": 0.01637601270611306,
+          "weight_decay": 4.2583166797807285e-06
         }
       },
-      "training_rows_first_month": 2375,
-      "forecasts": 1180
+      "training_rows_first_month": 2349,
+      "forecasts": 1156
     },
     "all_attendances": {
+      "reference_benchmark": "Last month, day-adjusted",
+      "benchmark_development_MAE": {
+        "Last month": 1309.1342925659471,
+        "Three-month mean": 1292.7865707434053,
+        "Same month last year": 2305.0335731414866,
+        "Last month, day-adjusted": 1138.1609451609218,
+        "Three-month mean, day-adjusted": 1195.8160681286001
+      },
       "indicators": [
         "patient_days",
         "consultations",
@@ -56,14 +97,15 @@
       "indicator_missing_share": {
         "patient_days": 0.004166666666666667,
         "consultations": 0.0,
-        "discharges": 0.002976190476190476,
+        "discharges": 0.01369047619047619,
         "beds": 0.0035714285714285713,
         "occupancy": 0.004761904761904762
       },
       "chosen": {
         "Linear regression": {},
+        "Linear regression, daily rate": {},
         "Ridge regression": {
-          "alpha": 5402.657907026146
+          "alpha": 6628.774433230947
         },
         "Poisson GLM": {
           "alpha": 99.06480208162196
@@ -74,21 +116,45 @@
           "max_features": 0.40236862291136544
         },
         "Gradient boosting": {
-          "learning_rate": 0.013562549688509493,
-          "max_iter": 370,
+          "learning_rate": 0.010240779164174034,
+          "max_iter": 411,
           "max_depth": 5,
-          "min_samples_leaf": 62,
-          "l2_regularization": 1.2239599998160708
+          "min_samples_leaf": 46,
+          "l2_regularization": 0.5401111545151076
         },
         "LSTM": {
           "hidden": 6,
           "epochs": 327,
           "lr": 0.0012655144878785459,
           "weight_decay": 0.003172384010166089
+        },
+        "Ridge regression, daily rate": {
+          "alpha": 5029.777172432728
+        },
+        "Poisson GLM, daily rate": {
+          "alpha": 99.06480208162196
+        },
+        "Random forest, daily rate": {
+          "max_depth": 1,
+          "min_samples_leaf": 14,
+          "max_features": 0.40236862291136544
+        },
+        "Gradient boosting, daily rate": {
+          "learning_rate": 0.18577283823845972,
+          "max_iter": 307,
+          "max_depth": 3,
+          "min_samples_leaf": 23,
+          "l2_regularization": 0.2982836746472067
+        },
+        "LSTM, daily rate": {
+          "hidden": 5,
+          "epochs": 138,
+          "lr": 0.0032896913672957138,
+          "weight_decay": 2.4596834066357707e-05
         }
       },
-      "training_rows_first_month": 2646,
-      "forecasts": 1248
+      "training_rows_first_month": 2641,
+      "forecasts": 1220
     }
   },
   "config": {
@@ -113,6 +179,10 @@
       "mase_scale_months": [
         "2014-01",
         "2022-12"
+      ],
+      "mase_scale_months_before_pandemic": [
+        "2014-01",
+        "2019-12"
       ],
       "local_min_months": 24
     },
@@ -140,6 +210,11 @@
       "window": 12,
       "seeds": 5
     },
+    "explain": {
+      "shap_background": 50,
+      "shap_permutations": 10,
+      "lime_samples": 2000
+    },
     "bootstrap": {
       "reps": 1000,
       "block_months": 3
@@ -148,10 +223,10 @@
       "workers": 6
     }
   },
-  "started": "2026-11-01T16:34:55+00:00",
-  "runtime_minutes": 52.3,
-  "git_commit": "e720bb49261e446075d33d8bdfc76ab67b88611e",
-  "code_sha256": "a3aa62d1a7d3ebca9747e91b6b52a23d01f1b20b449f0171bdb8f2c80e38474a",
+  "started": "2026-12-01T19:10:03+00:00",
+  "runtime_minutes": 270.7,
+  "git_commit": "14deb5faeb29129ce818f004fa5cc95956446e0d-dirty",
+  "code_sha256": "a8f1088b8c7ca81fe63cf69edfb672481b6c1f2c3af6d96e4e9306d2c685a111",
   "python": "3.12.11",
   "platform": "macOS-26.3.1-arm64-arm-64bit",
   "packages": {
@@ -161,6 +236,7 @@
     "torch": "2.15.0",
     "optuna": "5.0.0",
     "shap": "0.54.1",
+    "lime": "0.2.0.1",
     "matplotlib": "3.11.2"
   },
   "data_sha256": {
@@ -201,5 +277,24 @@
       "modified": "2026-08-31T16:33:58.673000+00:00",
       "records": 7771
     }
+  },
+  "results_sha256": {
+    "ablation.csv": "c748e82f96e1ee05bc362f44283cfc5c1c493821b52591122b40e4afb09130a0",
+    "explanation_agreement.csv": "75284696aad6535657a096e5f042a5cd59e4983f2f8e77b7b2aa7315f352f139",
+    "explanation_summary.csv": "bd615bb8633171d4cd0e0b4f5ae762646e0259ae5de7667326100f1c21e84044",
+    "forecasts_all_attendances.csv": "d1460b9bc33696126dbd892fc51bf6d97d1b438ffcac20361272b5f792fa68c2",
+    "forecasts_emergency_cases.csv": "acc83cccb9632049e8ffc871e73a9ef61684c775330c2330c123e432409cb76a",
+    "hospitals.csv": "f1402b98ab945e161817842afee43f8492700592934f737ca221f47a80c88b71",
+    "lime_fit.csv": "93f35947a8d841b42b59c542bd387b1299b77e9c3a11a975f20b32bfdbece40c",
+    "lime_values.csv": "ffdc0ea50f71099717d91446cd56f77b204ca07f92b964cbec3c33d2d251398f",
+    "linear_coefficients.csv": "d4a7c465ddb74dfe4993185e202ed23871b0921aa9cbafa6eb812427bfba173a",
+    "panel.csv": "5c49cc0eb476049f7d954c17dcffb33b18aa339eb6177c0bb89c0a5e4b6763af",
+    "per_hospital.csv": "639865a5b5893133047d423022ade5e762c5e5b0dc70912ec82dac192e54cd81",
+    "per_hospital_models.csv": "b4dc4ca1e904ceebad7049357a9b09c433bfa1194f1e91865e50239a07515c82",
+    "permutation_importance.csv": "b96e1e3020119bd9926205b8ecc9c6b339eefad834982a5d278195fb14c150c2",
+    "scorecard.csv": "aec00ed01b23fae941be812d7e1c5f008129b6efa4a13035c53b0f87954c245d",
+    "shap_values.csv": "96739329b82a33d8050371125de2d2d83ac9611c4bdcf9f792b67229f189d58b",
+    "shap_values_glm_lstm.csv": "cf2d33c37f26d5778d46f28e3e058655529b2ba0b60107303e37d6f41b0e947c",
+    "tuning_trials.csv": "a294267ed6f8f3630739b10d741822964b58596555f84f2954a44d281c9c24ff"
   }
 }

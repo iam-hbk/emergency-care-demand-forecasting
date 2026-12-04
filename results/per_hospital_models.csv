@@ -1,0 +1,13 @@
+target,per_hospital_model,method,forecasts,MAE,WAPE
+emergency_cases,Local linear regression,Local linear regression,1147,434.88911173982666,6.278318587937012
+emergency_cases,Local linear regression,Linear regression,1147,384.1002047523779,5.545099635812344
+emergency_cases,Local linear regression,"Last month, day-adjusted",1147,363.5459251486073,5.24836579673842
+emergency_cases,Local gradient boosting,Local gradient boosting,1147,425.14537282219055,6.13765216168903
+emergency_cases,Local gradient boosting,Gradient boosting,1147,360.69812906182887,5.20725331398449
+emergency_cases,Local gradient boosting,"Last month, day-adjusted",1147,363.5459251486073,5.24836579673842
+all_attendances,Local linear regression,Local linear regression,1220,795.4575521163331,6.28532181444443
+all_attendances,Local linear regression,Linear regression,1220,745.8737449972383,5.893534491915781
+all_attendances,Local linear regression,"Last month, day-adjusted",1220,666.9891283249929,5.270226308248377
+all_attendances,Local gradient boosting,Local gradient boosting,1220,755.9134572251324,5.9728634543586425
+all_attendances,Local gradient boosting,Gradient boosting,1220,608.2174139104591,4.805840574906386
+all_attendances,Local gradient boosting,"Last month, day-adjusted",1220,666.9891283249929,5.270226308248377

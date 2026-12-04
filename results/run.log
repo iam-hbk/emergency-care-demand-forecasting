@@ -1,17 +1,29 @@
 panel: 35 hospitals, 5460 hospital-months
+emergency_cases: reference benchmark is 'Last month, day-adjusted' (lowest MAE in 2022)
 emergency_cases: tuning on 2022
-  emergency_cases Ridge regression: MAE 470.8 with {'alpha': 3086.8211168686225}
-  emergency_cases Poisson GLM: MAE 527.8 with {'alpha': 24.7730860096581}
-  emergency_cases Random forest: MAE 463.1 with {'max_depth': 1, 'min_samples_leaf': 90, 'max_features': 0.9134093016183442}
-  emergency_cases Gradient boosting: MAE 498.8 with {'learning_rate': 0.03238470483243157, 'max_iter': 486, 'max_depth': 8, 'min_samples_leaf': 44, 'l2_regularization': 0.241388402146106}
-  emergency_cases LSTM: MAE 485.3 with {'hidden': 11, 'epochs': 278, 'lr': 0.008627501155708475, 'weight_decay': 1.5077966177925297e-06}
+  emergency_cases Ridge regression: MAE 469.0 with {'alpha': 2705.5159466221594}
+  emergency_cases Poisson GLM: MAE 522.3 with {'alpha': 40.3649585105196}
+  emergency_cases Random forest: MAE 474.5 with {'max_depth': 1, 'min_samples_leaf': 92, 'max_features': 0.7283496279739625}
+  emergency_cases Gradient boosting: MAE 486.5 with {'learning_rate': 0.012650563944277386, 'max_iter': 530, 'max_depth': 8, 'min_samples_leaf': 54, 'l2_regularization': 0.006108403116272914}
+  emergency_cases LSTM: MAE 431.6 with {'hidden': 20, 'epochs': 307, 'lr': 0.005397119626232315, 'weight_decay': 2.912521361298023e-06}
+  emergency_cases Ridge regression, daily rate: MAE 449.7 with {'alpha': 1152.7980149068064}
+  emergency_cases Poisson GLM, daily rate: MAE 473.2 with {'alpha': 1.044439505633723e-06}
+  emergency_cases Random forest, daily rate: MAE 447.5 with {'max_depth': 1, 'min_samples_leaf': 90, 'max_features': 0.9134093016183442}
+  emergency_cases Gradient boosting, daily rate: MAE 470.1 with {'learning_rate': 0.019525717869072964, 'max_iter': 60, 'max_depth': 7, 'min_samples_leaf': 250, 'l2_regularization': 0.002134724413019003}
+  emergency_cases LSTM, daily rate: MAE 428.8 with {'hidden': 28, 'epochs': 393, 'lr': 0.01637601270611306, 'weight_decay': 4.2583166797807285e-06}
 emergency_cases: forecasting 36 months
+all_attendances: reference benchmark is 'Last month, day-adjusted' (lowest MAE in 2022)
 all_attendances: tuning on 2022
-  all_attendances Ridge regression: MAE 1049.3 with {'alpha': 5402.657907026146}
-  all_attendances Poisson GLM: MAE 1305.4 with {'alpha': 99.06480208162196}
-  all_attendances Random forest: MAE 1076.8 with {'max_depth': 1, 'min_samples_leaf': 14, 'max_features': 0.40236862291136544}
-  all_attendances Gradient boosting: MAE 1107.3 with {'learning_rate': 0.013562549688509493, 'max_iter': 370, 'max_depth': 5, 'min_samples_leaf': 62, 'l2_regularization': 1.2239599998160708}
-  all_attendances LSTM: MAE 1082.6 with {'hidden': 6, 'epochs': 327, 'lr': 0.0012655144878785459, 'weight_decay': 0.003172384010166089}
+  all_attendances Ridge regression: MAE 1049.3 with {'alpha': 6628.774433230947}
+  all_attendances Poisson GLM: MAE 1307.6 with {'alpha': 99.06480208162196}
+  all_attendances Random forest: MAE 1071.2 with {'max_depth': 1, 'min_samples_leaf': 14, 'max_features': 0.40236862291136544}
+  all_attendances Gradient boosting: MAE 1087.3 with {'learning_rate': 0.010240779164174034, 'max_iter': 411, 'max_depth': 5, 'min_samples_leaf': 46, 'l2_regularization': 0.5401111545151076}
+  all_attendances LSTM: MAE 1082.0 with {'hidden': 6, 'epochs': 327, 'lr': 0.0012655144878785459, 'weight_decay': 0.003172384010166089}
+  all_attendances Ridge regression, daily rate: MAE 1007.5 with {'alpha': 5029.777172432728}
+  all_attendances Poisson GLM, daily rate: MAE 1178.4 with {'alpha': 99.06480208162196}
+  all_attendances Random forest, daily rate: MAE 1077.9 with {'max_depth': 1, 'min_samples_leaf': 14, 'max_features': 0.40236862291136544}
+  all_attendances Gradient boosting, daily rate: MAE 1130.5 with {'learning_rate': 0.18577283823845972, 'max_iter': 307, 'max_depth': 3, 'min_samples_leaf': 23, 'l2_regularization': 0.2982836746472067}
+  all_attendances LSTM, daily rate: MAE 1057.9 with {'hidden': 5, 'epochs': 138, 'lr': 0.0032896913672957138, 'weight_decay': 2.4596834066357707e-05}
 all_attendances: forecasting 36 months
-done in 52.3 minutes
+done in 270.7 minutes
 figures in results/figures

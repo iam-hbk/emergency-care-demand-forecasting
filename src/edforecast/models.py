@@ -62,35 +62,53 @@ class Forecaster:
 
     Most families learn target / level and multiply back. The Poisson GLM is fitted
     on counts, with log(level) as an input, so its link stays a log of counts.
+    With daily=True the level is the hospital's normal attendances per day times the
+    days in the forecast month, so the model learns a daily rate and the length of
+    the month is applied as arithmetic.
     """
 
-    def __init__(self, family: str, params: dict, features: list[str], target: str, seed: int, window: int = 12):
-        self.family, self.params, self.features, self.target, self.seed, self.window = family, params, features, target, seed, window
+    def __init__(self, family: str, params: dict, features: list[str], target: str, seed: int, window: int = 12, daily: bool = False):
+        self.family, self.params, self.features, self.target, self.seed, self.window, self.daily = family, params, features, target, seed, window, daily
+
+    def level(self, rows: pd.DataFrame) -> np.ndarray:
+        if self.daily:
+            return rows[f"{self.target}_daily_level"].to_numpy() * rows["days"].to_numpy()
+        return rows[f"{self.target}_level"].to_numpy()
 
     def inputs(self, rows: pd.DataFrame) -> pd.DataFrame:
         X = rows[self.features]
         if self.family == "Poisson GLM":
-            X = X.assign(log_level=np.log(rows[f"{self.target}_level"]))
+            X = X.assign(log_level=np.log(self.level(rows)))
         return X
 
     def fit(self, rows: pd.DataFrame) -> "Forecaster":
+        scaled = rows[self.target].to_numpy() / self.level(rows)
         if self.family == "LSTM":
-            self.model = _fit_lstm(rows[self.features].to_numpy(np.float32), rows[f"{self.target}_scaled"].to_numpy(np.float32), self.window, self.params, self.seed)
+            self.model = _fit_lstm(rows[self.features].to_numpy(np.float32), scaled.astype(np.float32), self.window, self.params, self.seed)
         elif self.family == "Poisson GLM":
             self.model = _estimator(self.family, self.params, self.seed).fit(self.inputs(rows), rows[self.target])
         else:
-            self.model = _estimator(self.family, self.params, self.seed).fit(rows[self.features], rows[f"{self.target}_scaled"])
+            self.model = _estimator(self.family, self.params, self.seed).fit(rows[self.features], scaled)
         return self
 
     def predict_scaled(self, rows: pd.DataFrame) -> np.ndarray:
         if self.family == "LSTM":
             return _predict_lstm(self.model, rows[self.features].to_numpy(np.float32), self.window)
         if self.family == "Poisson GLM":
-            return self.model.predict(self.inputs(rows)) / rows[f"{self.target}_level"].to_numpy()
+            return self.model.predict(self.inputs(rows)) / self.level(rows)
         return self.model.predict(rows[self.features])
 
     def predict(self, rows: pd.DataFrame) -> np.ndarray:
-        return self.predict_scaled(rows) * rows[f"{self.target}_level"].to_numpy()
+        return self.predict_scaled(rows) * self.level(rows)
+
+    def scaled_from(self, X: np.ndarray) -> np.ndarray:
+        """The scaled forecast from a plain matrix laid out like inputs(rows). SHAP and LIME call the model this way."""
+        if self.family == "LSTM":
+            return _predict_lstm(self.model, np.asarray(X, dtype=np.float32), self.window)
+        if self.family == "Poisson GLM":
+            # the last column is log(level), so dividing by its exponential turns the count into a share of the level
+            return self.model.predict(pd.DataFrame(X, columns=[*self.features, "log_level"])) / np.exp(X[:, -1])
+        return self.model.predict(pd.DataFrame(X, columns=self.features))
 
 
 class _LSTMNet(nn.Module):
